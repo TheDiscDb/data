@@ -1,0 +1,2054 @@
+{
+  "$schema": "https://schemas.thediscdb.com/optical-disc-manifest/v1/optical-disc-manifest.schema.json",
+  "schemaVersion": 1,
+  "producer": {
+    "name": "thediscdb",
+    "version": "1.0.0\u002B08daf23de6fc006b48da88bc7353b36a6a3798b5",
+    "uri": "https://thediscdb.com/"
+  },
+  "disc": {
+    "format": "uhd-blu-ray",
+    "identifiers": [
+      {
+        "kind": "aacs-disc-id",
+        "value": "8DA110B02E77401F53B0DD2E00ED2CFC3C58C05D"
+      },
+      {
+        "kind": "matrix256",
+        "value": "3d06a893056e29bc6caa90b90b4acfe3df084deb078242117b30b2e33a61c158"
+      },
+      {
+        "kind": "thediscdb-content-hash",
+        "value": "5FBC4A24556AC5791D2C8620F4D4FAC4"
+      }
+    ],
+    "files": [
+      {
+        "path": "AACS/CPSUnit00001.cci",
+        "sizeBytes": 2048
+      },
+      {
+        "path": "AACS/Content000.cer",
+        "sizeBytes": 240
+      },
+      {
+        "path": "AACS/Content001.cer",
+        "sizeBytes": 280
+      },
+      {
+        "path": "AACS/ContentHash000.tbl",
+        "sizeBytes": 1288152
+      },
+      {
+        "path": "AACS/ContentHash001.tbl",
+        "sizeBytes": 1258252
+      },
+      {
+        "path": "AACS/ContentRevocation.lst",
+        "sizeBytes": 1048576
+      },
+      {
+        "path": "AACS/DH_Pairing_Server.cer",
+        "sizeBytes": 144
+      },
+      {
+        "path": "AACS/DUPLICATE/CPSUnit00001.cci",
+        "sizeBytes": 2048
+      },
+      {
+        "path": "AACS/DUPLICATE/Content000.cer",
+        "sizeBytes": 240
+      },
+      {
+        "path": "AACS/DUPLICATE/Content001.cer",
+        "sizeBytes": 280
+      },
+      {
+        "path": "AACS/DUPLICATE/ContentHash000.tbl",
+        "sizeBytes": 1288152
+      },
+      {
+        "path": "AACS/DUPLICATE/ContentHash001.tbl",
+        "sizeBytes": 1258252
+      },
+      {
+        "path": "AACS/DUPLICATE/ContentRevocation.lst",
+        "sizeBytes": 1048576
+      },
+      {
+        "path": "AACS/DUPLICATE/DH_Pairing_Server.cer",
+        "sizeBytes": 144
+      },
+      {
+        "path": "AACS/DUPLICATE/MKB_RO.inf",
+        "sizeBytes": 5242880
+      },
+      {
+        "path": "AACS/DUPLICATE/Unit_Key_RO.inf",
+        "sizeBytes": 65536
+      },
+      {
+        "path": "AACS/MKB_RO.inf",
+        "sizeBytes": 5242880
+      },
+      {
+        "path": "AACS/Unit_Key_RO.inf",
+        "sizeBytes": 65536
+      },
+      {
+        "path": "BDMV/BACKUP/BDJO/00000.bdjo",
+        "sizeBytes": 316
+      },
+      {
+        "path": "BDMV/BACKUP/BDJO/00001.bdjo",
+        "sizeBytes": 316
+      },
+      {
+        "path": "BDMV/BACKUP/BDJO/00002.bdjo",
+        "sizeBytes": 316
+      },
+      {
+        "path": "BDMV/BACKUP/BDJO/00003.bdjo",
+        "sizeBytes": 316
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00000.clpi",
+        "sizeBytes": 420
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00004.clpi",
+        "sizeBytes": 360
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00277.clpi",
+        "sizeBytes": 388
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00278.clpi",
+        "sizeBytes": 784
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00279.clpi",
+        "sizeBytes": 52228
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00280.clpi",
+        "sizeBytes": 3812
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00281.clpi",
+        "sizeBytes": 14764
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00282.clpi",
+        "sizeBytes": 1572
+      },
+      {
+        "path": "BDMV/BACKUP/JAR/03001.jar",
+        "sizeBytes": 792766
+      },
+      {
+        "path": "BDMV/BACKUP/JAR/55555.jar",
+        "sizeBytes": 6725
+      },
+      {
+        "path": "BDMV/BACKUP/MovieObject.bdmv",
+        "sizeBytes": 31942
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00000.mpls",
+        "sizeBytes": 244
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00001.mpls",
+        "sizeBytes": 214
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00005.mpls",
+        "sizeBytes": 214
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00012.mpls",
+        "sizeBytes": 28934
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00014.mpls",
+        "sizeBytes": 230
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00451.mpls",
+        "sizeBytes": 244
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00453.mpls",
+        "sizeBytes": 244
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00460.mpls",
+        "sizeBytes": 292
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00461.mpls",
+        "sizeBytes": 260
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00462.mpls",
+        "sizeBytes": 260
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00800.mpls",
+        "sizeBytes": 502
+      },
+      {
+        "path": "BDMV/BACKUP/index.bdmv",
+        "sizeBytes": 276
+      },
+      {
+        "path": "BDMV/BDJO/00000.bdjo",
+        "sizeBytes": 316
+      },
+      {
+        "path": "BDMV/BDJO/00001.bdjo",
+        "sizeBytes": 316
+      },
+      {
+        "path": "BDMV/BDJO/00002.bdjo",
+        "sizeBytes": 316
+      },
+      {
+        "path": "BDMV/BDJO/00003.bdjo",
+        "sizeBytes": 316
+      },
+      {
+        "path": "BDMV/CLIPINF/00000.clpi",
+        "sizeBytes": 420
+      },
+      {
+        "path": "BDMV/CLIPINF/00004.clpi",
+        "sizeBytes": 360
+      },
+      {
+        "path": "BDMV/CLIPINF/00277.clpi",
+        "sizeBytes": 388
+      },
+      {
+        "path": "BDMV/CLIPINF/00278.clpi",
+        "sizeBytes": 784
+      },
+      {
+        "path": "BDMV/CLIPINF/00279.clpi",
+        "sizeBytes": 52228
+      },
+      {
+        "path": "BDMV/CLIPINF/00280.clpi",
+        "sizeBytes": 3812
+      },
+      {
+        "path": "BDMV/CLIPINF/00281.clpi",
+        "sizeBytes": 14764
+      },
+      {
+        "path": "BDMV/CLIPINF/00282.clpi",
+        "sizeBytes": 1572
+      },
+      {
+        "path": "BDMV/JAR/03000/bluray_project.bin",
+        "sizeBytes": 45020
+      },
+      {
+        "path": "BDMV/JAR/03000/common_composite_1.png",
+        "sizeBytes": 362188
+      },
+      {
+        "path": "BDMV/JAR/03000/common_composite_2.png",
+        "sizeBytes": 1360966
+      },
+      {
+        "path": "BDMV/JAR/03000/loader.png",
+        "sizeBytes": 160028
+      },
+      {
+        "path": "BDMV/JAR/03000/projectsettings.xml",
+        "sizeBytes": 4156
+      },
+      {
+        "path": "BDMV/JAR/03000/resources.xml",
+        "sizeBytes": 8951
+      },
+      {
+        "path": "BDMV/JAR/03000/timerfontresource.txt",
+        "sizeBytes": 507
+      },
+      {
+        "path": "BDMV/JAR/03000/timerfontshift.txt",
+        "sizeBytes": 60
+      },
+      {
+        "path": "BDMV/JAR/03001.jar",
+        "sizeBytes": 792766
+      },
+      {
+        "path": "BDMV/JAR/55555.jar",
+        "sizeBytes": 6725
+      },
+      {
+        "path": "BDMV/META/DL/Jacket_LRG.jpg",
+        "sizeBytes": 10922
+      },
+      {
+        "path": "BDMV/META/DL/Jacket_SML.jpg",
+        "sizeBytes": 5636
+      },
+      {
+        "path": "BDMV/META/DL/bdmt_eng.xml",
+        "sizeBytes": 483
+      },
+      {
+        "path": "BDMV/MovieObject.bdmv",
+        "sizeBytes": 31942
+      },
+      {
+        "path": "BDMV/PLAYLIST/00000.mpls",
+        "sizeBytes": 244
+      },
+      {
+        "path": "BDMV/PLAYLIST/00001.mpls",
+        "sizeBytes": 214
+      },
+      {
+        "path": "BDMV/PLAYLIST/00005.mpls",
+        "sizeBytes": 214
+      },
+      {
+        "path": "BDMV/PLAYLIST/00012.mpls",
+        "sizeBytes": 28934
+      },
+      {
+        "path": "BDMV/PLAYLIST/00014.mpls",
+        "sizeBytes": 230
+      },
+      {
+        "path": "BDMV/PLAYLIST/00451.mpls",
+        "sizeBytes": 244
+      },
+      {
+        "path": "BDMV/PLAYLIST/00453.mpls",
+        "sizeBytes": 244
+      },
+      {
+        "path": "BDMV/PLAYLIST/00460.mpls",
+        "sizeBytes": 292
+      },
+      {
+        "path": "BDMV/PLAYLIST/00461.mpls",
+        "sizeBytes": 260
+      },
+      {
+        "path": "BDMV/PLAYLIST/00462.mpls",
+        "sizeBytes": 260
+      },
+      {
+        "path": "BDMV/PLAYLIST/00800.mpls",
+        "sizeBytes": 502
+      },
+      {
+        "path": "BDMV/STREAM/00000.m2ts",
+        "sizeBytes": 31567872
+      },
+      {
+        "path": "BDMV/STREAM/00004.m2ts",
+        "sizeBytes": 3999744
+      },
+      {
+        "path": "BDMV/STREAM/00277.m2ts",
+        "sizeBytes": 1634304
+      },
+      {
+        "path": "BDMV/STREAM/00278.m2ts",
+        "sizeBytes": 180934656
+      },
+      {
+        "path": "BDMV/STREAM/00279.m2ts",
+        "sizeBytes": 50297143296
+      },
+      {
+        "path": "BDMV/STREAM/00280.m2ts",
+        "sizeBytes": 2174392320
+      },
+      {
+        "path": "BDMV/STREAM/00281.m2ts",
+        "sizeBytes": 9136969728
+      },
+      {
+        "path": "BDMV/STREAM/00282.m2ts",
+        "sizeBytes": 751792128
+      },
+      {
+        "path": "BDMV/index.bdmv",
+        "sizeBytes": 276
+      },
+      {
+        "path": "CERTIFICATE/BACKUP/app.discroot.crt",
+        "sizeBytes": 890
+      },
+      {
+        "path": "CERTIFICATE/BACKUP/bu.discroot.crt",
+        "sizeBytes": 892
+      },
+      {
+        "path": "CERTIFICATE/BACKUP/id.bdmv",
+        "sizeBytes": 104
+      },
+      {
+        "path": "CERTIFICATE/app.discroot.crt",
+        "sizeBytes": 890
+      },
+      {
+        "path": "CERTIFICATE/bu.discroot.crt",
+        "sizeBytes": 892
+      },
+      {
+        "path": "CERTIFICATE/id.bdmv",
+        "sizeBytes": 104
+      }
+    ],
+    "titles": [
+      {
+        "source": {
+          "path": "BDMV/PLAYLIST/00800.mpls"
+        },
+        "durationSeconds": 6284.194556,
+        "sizeBytes": 50297143296,
+        "chapters": [
+          {
+            "startSeconds": 0,
+            "durationSeconds": 404.737667
+          },
+          {
+            "startSeconds": 404.737667,
+            "durationSeconds": 254.504244
+          },
+          {
+            "startSeconds": 659.241911,
+            "durationSeconds": 476.726244
+          },
+          {
+            "startSeconds": 1135.968156,
+            "durationSeconds": 319.736089
+          },
+          {
+            "startSeconds": 1455.704244,
+            "durationSeconds": 323.239578
+          },
+          {
+            "startSeconds": 1778.943822,
+            "durationSeconds": 393.184467
+          },
+          {
+            "startSeconds": 2172.128289,
+            "durationSeconds": 551.6344
+          },
+          {
+            "startSeconds": 2723.762689,
+            "durationSeconds": 222.555667
+          },
+          {
+            "startSeconds": 2946.318356,
+            "durationSeconds": 330.371711
+          },
+          {
+            "startSeconds": 3276.690067,
+            "durationSeconds": 432.265178
+          },
+          {
+            "startSeconds": 3708.955244,
+            "durationSeconds": 350.808778
+          },
+          {
+            "startSeconds": 4059.764022,
+            "durationSeconds": 350.224889
+          },
+          {
+            "startSeconds": 4409.988911,
+            "durationSeconds": 233.733489
+          },
+          {
+            "startSeconds": 4643.7224,
+            "durationSeconds": 515.4316
+          },
+          {
+            "startSeconds": 5159.154,
+            "durationSeconds": 474.390578
+          },
+          {
+            "startSeconds": 5633.544578,
+            "durationSeconds": 650.649978
+          }
+        ],
+        "segments": [
+          {
+            "clip": "00279",
+            "startSeconds": 0,
+            "durationSeconds": 6284.194556
+          }
+        ],
+        "streams": [
+          {
+            "type": "audio",
+            "codec": "TrueHD",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 131,
+            "formatCode": 6,
+            "rateCode": 1,
+            "language": "deu",
+            "resolution": "1920x1080",
+            "frameRate": 23.976,
+            "isInterlaced": false,
+            "sampleRate": "48 kHz"
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4353,
+            "codingTypeCode": 129,
+            "formatCode": 6,
+            "rateCode": 1,
+            "language": "eng",
+            "resolution": "1920x1080",
+            "frameRate": 23.976,
+            "isInterlaced": false,
+            "sampleRate": "48 kHz"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4768,
+            "codingTypeCode": 144,
+            "language": "eng"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4769,
+            "codingTypeCode": 144,
+            "language": "spa"
+          },
+          {
+            "type": "video",
+            "codec": "HEVC Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 36,
+            "formatCode": 8,
+            "rateCode": 1,
+            "dynamicRangeTypeCode": 1,
+            "colorSpaceCode": 2,
+            "hdrPlusFlag": false,
+            "resolution": "3840x2160",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          }
+        ],
+        "extensions": {
+          "thediscdb.optical-disc-manifest/unsupported-mpls-extensions": [
+            {
+              "typeIdentifier": 3,
+              "versionIdentifier": 5,
+              "name": "Static metadata extension",
+              "relativeStartAddress": 24,
+              "length": 36,
+              "overlapsAnotherEntry": false,
+              "rawDataHex": "00000020010000001000000033C286C41D4C0BB884D03E803D13404203E8000101AC00CC",
+              "isRawDataTruncated": false
+            }
+          ]
+        }
+      },
+      {
+        "source": {
+          "path": "BDMV/STREAM/00004.m2ts"
+        },
+        "durationSeconds": 5.004978,
+        "sizeBytes": 3999744,
+        "segments": [
+          {
+            "clip": "00004",
+            "startSeconds": 0,
+            "durationSeconds": 5.004978
+          }
+        ],
+        "streams": [
+          {
+            "type": "video",
+            "codec": "HEVC Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 36,
+            "formatCode": 8,
+            "rateCode": 1,
+            "dynamicRangeTypeCode": 1,
+            "colorSpaceCode": 2,
+            "hdrPlusFlag": false,
+            "resolution": "3840x2160",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          }
+        ],
+        "extensions": {
+          "thediscdb.optical-disc-manifest/unsupported-mpls-extensions": [
+            {
+              "typeIdentifier": 3,
+              "versionIdentifier": 5,
+              "name": "Static metadata extension",
+              "relativeStartAddress": 24,
+              "length": 36,
+              "overlapsAnotherEntry": false,
+              "rawDataHex": "00000020010000001000000033C286C41D4C0BB884D03E803D1340420FA0003201900019",
+              "isRawDataTruncated": false
+            }
+          ]
+        }
+      },
+      {
+        "source": {
+          "path": "BDMV/STREAM/00000.m2ts"
+        },
+        "durationSeconds": 9.008978,
+        "sizeBytes": 31567872,
+        "segments": [
+          {
+            "clip": "00000",
+            "startSeconds": 0,
+            "durationSeconds": 9.008978
+          }
+        ],
+        "streams": [
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "resolution": "720x480",
+            "frameRate": 23.976,
+            "isInterlaced": false,
+            "sampleRate": "48 kHz"
+          },
+          {
+            "type": "video",
+            "codec": "HEVC Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 36,
+            "formatCode": 8,
+            "rateCode": 1,
+            "dynamicRangeTypeCode": 1,
+            "colorSpaceCode": 2,
+            "hdrPlusFlag": false,
+            "resolution": "3840x2160",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          }
+        ],
+        "extensions": {
+          "thediscdb.optical-disc-manifest/unsupported-mpls-extensions": [
+            {
+              "typeIdentifier": 3,
+              "versionIdentifier": 5,
+              "name": "Static metadata extension",
+              "relativeStartAddress": 24,
+              "length": 36,
+              "overlapsAnotherEntry": false,
+              "rawDataHex": "00000020010000001000000033C286C41D4C0BB884D03E803D13404203E8003201410012",
+              "isRawDataTruncated": false
+            }
+          ]
+        }
+      },
+      {
+        "source": {
+          "path": "BDMV/STREAM/00277.m2ts"
+        },
+        "durationSeconds": 10.427067,
+        "sizeBytes": 1634304,
+        "segments": [
+          {
+            "clip": "00277",
+            "startSeconds": 0,
+            "durationSeconds": 10.427067
+          }
+        ],
+        "streams": [
+          {
+            "type": "video",
+            "codec": "HEVC Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 36,
+            "formatCode": 8,
+            "rateCode": 1,
+            "dynamicRangeTypeCode": 1,
+            "colorSpaceCode": 2,
+            "hdrPlusFlag": false,
+            "resolution": "3840x2160",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          }
+        ],
+        "extensions": {
+          "thediscdb.optical-disc-manifest/unsupported-mpls-extensions": [
+            {
+              "typeIdentifier": 3,
+              "versionIdentifier": 5,
+              "name": "Static metadata extension",
+              "relativeStartAddress": 24,
+              "length": 36,
+              "overlapsAnotherEntry": false,
+              "rawDataHex": "00000020010000001000000033C286C41D4C0BB884D03E803D1340420FA0003202A60004",
+              "isRawDataTruncated": false
+            }
+          ]
+        }
+      },
+      {
+        "source": {
+          "path": "BDMV/STREAM/00278.m2ts"
+        },
+        "durationSeconds": 60.059978,
+        "sizeBytes": 180934656,
+        "segments": [
+          {
+            "clip": "00278",
+            "startSeconds": 0,
+            "durationSeconds": 60.059978
+          }
+        ],
+        "streams": [
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "resolution": "720x480",
+            "frameRate": 23.976,
+            "isInterlaced": false,
+            "sampleRate": "48 kHz"
+          },
+          {
+            "type": "video",
+            "codec": "HEVC Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 36,
+            "formatCode": 8,
+            "rateCode": 1,
+            "dynamicRangeTypeCode": 1,
+            "colorSpaceCode": 2,
+            "hdrPlusFlag": false,
+            "resolution": "3840x2160",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          }
+        ],
+        "extensions": {
+          "thediscdb.optical-disc-manifest/unsupported-mpls-extensions": [
+            {
+              "typeIdentifier": 3,
+              "versionIdentifier": 5,
+              "name": "Static metadata extension",
+              "relativeStartAddress": 24,
+              "length": 36,
+              "overlapsAnotherEntry": false,
+              "rawDataHex": "00000020010000001000000033C286C41D4C0BB884D03E803D13404203E8000100BD0058",
+              "isRawDataTruncated": false
+            }
+          ]
+        }
+      },
+      {
+        "source": {
+          "path": "BDMV/STREAM/00280.m2ts"
+        },
+        "durationSeconds": 460.418267,
+        "sizeBytes": 2174392320,
+        "segments": [
+          {
+            "clip": "00280",
+            "startSeconds": 0,
+            "durationSeconds": 460.418267
+          }
+        ],
+        "streams": [
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 6,
+            "rateCode": 1,
+            "language": "eng",
+            "resolution": "1920x1080",
+            "frameRate": 23.976,
+            "isInterlaced": false,
+            "sampleRate": "48 kHz"
+          },
+          {
+            "type": "video",
+            "codec": "HEVC Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 36,
+            "formatCode": 8,
+            "rateCode": 1,
+            "dynamicRangeTypeCode": 0,
+            "colorSpaceCode": 1,
+            "hdrPlusFlag": false,
+            "resolution": "3840x2160",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          }
+        ],
+        "extensions": {
+          "thediscdb.optical-disc-manifest/unsupported-mpls-extensions": [
+            {
+              "typeIdentifier": 3,
+              "versionIdentifier": 5,
+              "name": "Static metadata extension",
+              "relativeStartAddress": 24,
+              "length": 36,
+              "overlapsAnotherEntry": false,
+              "rawDataHex": "000000200100000000000000000000000000000000000000000000000000000000000000",
+              "isRawDataTruncated": false
+            }
+          ]
+        }
+      },
+      {
+        "source": {
+          "path": "BDMV/STREAM/00281.m2ts"
+        },
+        "durationSeconds": 1925.131533,
+        "sizeBytes": 9136969728,
+        "segments": [
+          {
+            "clip": "00281",
+            "startSeconds": 0,
+            "durationSeconds": 1925.131533
+          }
+        ],
+        "streams": [
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "resolution": "720x480",
+            "frameRate": 23.976,
+            "isInterlaced": false,
+            "sampleRate": "48 kHz"
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4353,
+            "codingTypeCode": 129,
+            "formatCode": 6,
+            "rateCode": 1,
+            "language": "eng",
+            "resolution": "1920x1080",
+            "frameRate": 23.976,
+            "isInterlaced": false,
+            "sampleRate": "48 kHz"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4608,
+            "codingTypeCode": 144,
+            "language": "eng"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4609,
+            "codingTypeCode": 144,
+            "language": "eng"
+          },
+          {
+            "type": "video",
+            "codec": "HEVC Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 36,
+            "formatCode": 8,
+            "rateCode": 1,
+            "dynamicRangeTypeCode": 0,
+            "colorSpaceCode": 1,
+            "hdrPlusFlag": false,
+            "resolution": "3840x2160",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          }
+        ],
+        "extensions": {
+          "thediscdb.optical-disc-manifest/unsupported-mpls-extensions": [
+            {
+              "typeIdentifier": 3,
+              "versionIdentifier": 5,
+              "name": "Static metadata extension",
+              "relativeStartAddress": 24,
+              "length": 36,
+              "overlapsAnotherEntry": false,
+              "rawDataHex": "000000200100000000000000000000000000000000000000000000000000000000000000",
+              "isRawDataTruncated": false
+            }
+          ]
+        }
+      },
+      {
+        "source": {
+          "path": "BDMV/STREAM/00282.m2ts"
+        },
+        "durationSeconds": 165.373533,
+        "sizeBytes": 751792128,
+        "segments": [
+          {
+            "clip": "00282",
+            "startSeconds": 0,
+            "durationSeconds": 165.373533
+          }
+        ],
+        "streams": [
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 6,
+            "rateCode": 1,
+            "language": "yid",
+            "resolution": "1920x1080",
+            "frameRate": 23.976,
+            "isInterlaced": false,
+            "sampleRate": "48 kHz"
+          },
+          {
+            "type": "video",
+            "codec": "HEVC Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 36,
+            "formatCode": 8,
+            "rateCode": 1,
+            "dynamicRangeTypeCode": 0,
+            "colorSpaceCode": 1,
+            "hdrPlusFlag": false,
+            "resolution": "3840x2160",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          }
+        ],
+        "extensions": {
+          "thediscdb.optical-disc-manifest/unsupported-mpls-extensions": [
+            {
+              "typeIdentifier": 3,
+              "versionIdentifier": 5,
+              "name": "Static metadata extension",
+              "relativeStartAddress": 24,
+              "length": 36,
+              "overlapsAnotherEntry": false,
+              "rawDataHex": "000000200100000000000000000000000000000000000000000000000000000000000000",
+              "isRawDataTruncated": false
+            }
+          ]
+        }
+      }
+    ],
+    "clips": [
+      {
+        "clipId": "00000",
+        "streamPath": "BDMV/STREAM/00000.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00000.clpi",
+        "durationSeconds": 9.008978,
+        "numberOfSourcePackets": 164416,
+        "transportStreamRecordingRate": 13625000,
+        "streams": [
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "resolution": "720x480",
+            "frameRate": 23.976,
+            "isInterlaced": false,
+            "sampleRate": "48 kHz"
+          },
+          {
+            "type": "video",
+            "codec": "HEVC Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 36,
+            "formatCode": 8,
+            "rateCode": 1,
+            "dynamicRangeTypeCode": 1,
+            "colorSpaceCode": 2,
+            "hdrPlusFlag": false,
+            "resolution": "3840x2160",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          }
+        ]
+      },
+      {
+        "clipId": "00004",
+        "streamPath": "BDMV/STREAM/00004.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00004.clpi",
+        "durationSeconds": 5.004978,
+        "numberOfSourcePackets": 20832,
+        "transportStreamRecordingRate": 13625000,
+        "streams": [
+          {
+            "type": "video",
+            "codec": "HEVC Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 36,
+            "formatCode": 8,
+            "rateCode": 1,
+            "dynamicRangeTypeCode": 1,
+            "colorSpaceCode": 2,
+            "hdrPlusFlag": false,
+            "resolution": "3840x2160",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          }
+        ]
+      },
+      {
+        "clipId": "00277",
+        "streamPath": "BDMV/STREAM/00277.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00277.clpi",
+        "durationSeconds": 10.427067,
+        "numberOfSourcePackets": 8512,
+        "transportStreamRecordingRate": 13625000,
+        "streams": [
+          {
+            "type": "video",
+            "codec": "HEVC Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 36,
+            "formatCode": 8,
+            "rateCode": 1,
+            "dynamicRangeTypeCode": 1,
+            "colorSpaceCode": 2,
+            "hdrPlusFlag": false,
+            "resolution": "3840x2160",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          }
+        ]
+      },
+      {
+        "clipId": "00278",
+        "streamPath": "BDMV/STREAM/00278.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00278.clpi",
+        "durationSeconds": 60.059978,
+        "numberOfSourcePackets": 942368,
+        "transportStreamRecordingRate": 13625000,
+        "streams": [
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "resolution": "720x480",
+            "frameRate": 23.976,
+            "isInterlaced": false,
+            "sampleRate": "48 kHz"
+          },
+          {
+            "type": "video",
+            "codec": "HEVC Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 36,
+            "formatCode": 8,
+            "rateCode": 1,
+            "dynamicRangeTypeCode": 1,
+            "colorSpaceCode": 2,
+            "hdrPlusFlag": false,
+            "resolution": "3840x2160",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          }
+        ]
+      },
+      {
+        "clipId": "00279",
+        "streamPath": "BDMV/STREAM/00279.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00279.clpi",
+        "durationSeconds": 6284.194556,
+        "numberOfSourcePackets": 261964288,
+        "transportStreamRecordingRate": 13625000,
+        "streams": [
+          {
+            "type": "audio",
+            "codec": "TrueHD",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 131,
+            "formatCode": 6,
+            "rateCode": 1,
+            "language": "deu",
+            "resolution": "1920x1080",
+            "frameRate": 23.976,
+            "isInterlaced": false,
+            "sampleRate": "48 kHz"
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4353,
+            "codingTypeCode": 129,
+            "formatCode": 6,
+            "rateCode": 1,
+            "language": "eng",
+            "resolution": "1920x1080",
+            "frameRate": 23.976,
+            "isInterlaced": false,
+            "sampleRate": "48 kHz"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4768,
+            "codingTypeCode": 144,
+            "language": "eng"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4769,
+            "codingTypeCode": 144,
+            "language": "spa"
+          },
+          {
+            "type": "video",
+            "codec": "HEVC Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 36,
+            "formatCode": 8,
+            "rateCode": 1,
+            "dynamicRangeTypeCode": 1,
+            "colorSpaceCode": 2,
+            "hdrPlusFlag": false,
+            "resolution": "3840x2160",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          }
+        ]
+      },
+      {
+        "clipId": "00280",
+        "streamPath": "BDMV/STREAM/00280.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00280.clpi",
+        "durationSeconds": 460.418267,
+        "numberOfSourcePackets": 11324960,
+        "transportStreamRecordingRate": 13625000,
+        "streams": [
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 6,
+            "rateCode": 1,
+            "language": "eng",
+            "resolution": "1920x1080",
+            "frameRate": 23.976,
+            "isInterlaced": false,
+            "sampleRate": "48 kHz"
+          },
+          {
+            "type": "video",
+            "codec": "HEVC Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 36,
+            "formatCode": 8,
+            "rateCode": 1,
+            "dynamicRangeTypeCode": 0,
+            "colorSpaceCode": 1,
+            "hdrPlusFlag": false,
+            "resolution": "3840x2160",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          }
+        ]
+      },
+      {
+        "clipId": "00281",
+        "streamPath": "BDMV/STREAM/00281.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00281.clpi",
+        "durationSeconds": 1925.131533,
+        "numberOfSourcePackets": 47588384,
+        "transportStreamRecordingRate": 13625000,
+        "streams": [
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "resolution": "720x480",
+            "frameRate": 23.976,
+            "isInterlaced": false,
+            "sampleRate": "48 kHz"
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4353,
+            "codingTypeCode": 129,
+            "formatCode": 6,
+            "rateCode": 1,
+            "language": "eng",
+            "resolution": "1920x1080",
+            "frameRate": 23.976,
+            "isInterlaced": false,
+            "sampleRate": "48 kHz"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4608,
+            "codingTypeCode": 144,
+            "language": "eng"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4609,
+            "codingTypeCode": 144,
+            "language": "eng"
+          },
+          {
+            "type": "video",
+            "codec": "HEVC Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 36,
+            "formatCode": 8,
+            "rateCode": 1,
+            "dynamicRangeTypeCode": 0,
+            "colorSpaceCode": 1,
+            "hdrPlusFlag": false,
+            "resolution": "3840x2160",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          }
+        ]
+      },
+      {
+        "clipId": "00282",
+        "streamPath": "BDMV/STREAM/00282.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00282.clpi",
+        "durationSeconds": 165.373533,
+        "numberOfSourcePackets": 3915584,
+        "transportStreamRecordingRate": 13625000,
+        "streams": [
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 6,
+            "rateCode": 1,
+            "language": "yid",
+            "resolution": "1920x1080",
+            "frameRate": 23.976,
+            "isInterlaced": false,
+            "sampleRate": "48 kHz"
+          },
+          {
+            "type": "video",
+            "codec": "HEVC Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 36,
+            "formatCode": 8,
+            "rateCode": 1,
+            "dynamicRangeTypeCode": 0,
+            "colorSpaceCode": 1,
+            "hdrPlusFlag": false,
+            "resolution": "3840x2160",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          }
+        ]
+      }
+    ]
+  },
+  "extensions": {
+    "thediscdb.optical-disc-manifest/scan-diagnostics": [
+      {
+        "severity": "info",
+        "code": "ODM_BD_TITLES_PARTIAL",
+        "message": "Blu-ray playlist files are emitted as playback candidates; HDMV/BD-J logical-title resolution is not complete."
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_AUTHORED_MARKS",
+        "message": "Authored marks (index:type:playItem:time:duration, 45 kHz): 0:1:0:524280:0, 1:1:0:918423:0",
+        "path": "BDMV/PLAYLIST/00000.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_FINAL_MARK",
+        "message": "Resolved 2 entry marks from 2 authored marks. Final entry mark 1 references play item 0, timestamp 918423, duration 0; playlist start 394143, playlist end 405404, distance from end 11261 ticks (45 kHz).",
+        "path": "BDMV/PLAYLIST/00000.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_TERMINAL_SENTINEL_EXCLUDED",
+        "message": "Excluded a final entry mark 11261 ticks (45 kHz) before playlist end as a MakeMKV-style terminal chapter-end sentinel, not a legitimate chapter.",
+        "path": "BDMV/PLAYLIST/00000.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_EXTENSION_UNSUPPORTED",
+        "message": "Playlist declares unsupported MPLS extension entry type 3.5; its semantics are not represented in the manifest.",
+        "path": "BDMV/PLAYLIST/00000.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=0,clips=[00000@0],in=524280,out=929684,connection=1,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00000: start=524280,end=929684,duration=405404,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=929684],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00000.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_PRESENTATION_TIMING",
+        "message": "Mapped playlist part=none: playItemTicks=405404,trailingClipTicks=0,presentationTicks=405404 (45 kHz). Segment values are rounded seconds, alternate angles share a timeline: clip=00000,angle=,start=0,duration=9.008978",
+        "path": "BDMV/PLAYLIST/00000.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_SPLIT_DECISION",
+        "message": "Split not evaluated: fewer than two play items.",
+        "path": "BDMV/PLAYLIST/00000.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "MP023",
+        "message": "Unsupported MPLS ExtensionData entry type 3.5 was skipped",
+        "path": "BDMV/PLAYLIST/00000.mpls",
+        "byteOffset": 208
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_AUTHORED_MARKS",
+        "message": "Authored marks (index:type:playItem:time:duration, 45 kHz): 0:1:0:524280:0",
+        "path": "BDMV/PLAYLIST/00001.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_FINAL_MARK",
+        "message": "Resolved 1 entry marks from 1 authored marks. Final entry mark 0 references play item 0, timestamp 524280, duration 0; playlist start 0, playlist end 469218, distance from end 469218 ticks (45 kHz).",
+        "path": "BDMV/PLAYLIST/00001.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_EXTENSION_UNSUPPORTED",
+        "message": "Playlist declares unsupported MPLS extension entry type 3.5; its semantics are not represented in the manifest.",
+        "path": "BDMV/PLAYLIST/00001.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=0,clips=[00277@0],in=524280,out=993498,connection=1,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1],CLPI=[00277: start=524280,end=993498,duration=469218,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=993498],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1]]]",
+        "path": "BDMV/PLAYLIST/00001.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_PRESENTATION_TIMING",
+        "message": "Mapped playlist part=none: playItemTicks=469218,trailingClipTicks=0,presentationTicks=469218 (45 kHz). Segment values are rounded seconds, alternate angles share a timeline: clip=00277,angle=,start=0,duration=10.427067",
+        "path": "BDMV/PLAYLIST/00001.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_SPLIT_DECISION",
+        "message": "Split not evaluated: fewer than two play items.",
+        "path": "BDMV/PLAYLIST/00001.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "MP023",
+        "message": "Unsupported MPLS ExtensionData entry type 3.5 was skipped",
+        "path": "BDMV/PLAYLIST/00001.mpls",
+        "byteOffset": 178
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_AUTHORED_MARKS",
+        "message": "Authored marks (index:type:playItem:time:duration, 45 kHz): 0:1:0:524280:0",
+        "path": "BDMV/PLAYLIST/00005.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_FINAL_MARK",
+        "message": "Resolved 1 entry marks from 1 authored marks. Final entry mark 0 references play item 0, timestamp 524280, duration 0; playlist start 0, playlist end 225224, distance from end 225224 ticks (45 kHz).",
+        "path": "BDMV/PLAYLIST/00005.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_EXTENSION_UNSUPPORTED",
+        "message": "Playlist declares unsupported MPLS extension entry type 3.5; its semantics are not represented in the manifest.",
+        "path": "BDMV/PLAYLIST/00005.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=0,clips=[00004@0],in=524280,out=749504,connection=1,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1],CLPI=[00004: start=524280,end=749504,duration=225224,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=749504],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1]]]",
+        "path": "BDMV/PLAYLIST/00005.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_PRESENTATION_TIMING",
+        "message": "Mapped playlist part=none: playItemTicks=225224,trailingClipTicks=0,presentationTicks=225224 (45 kHz). Segment values are rounded seconds, alternate angles share a timeline: clip=00004,angle=,start=0,duration=5.004978",
+        "path": "BDMV/PLAYLIST/00005.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_SPLIT_DECISION",
+        "message": "Split not evaluated: fewer than two play items.",
+        "path": "BDMV/PLAYLIST/00005.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "MP023",
+        "message": "Unsupported MPLS ExtensionData entry type 3.5 was skipped",
+        "path": "BDMV/PLAYLIST/00005.mpls",
+        "byteOffset": 178
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_AUTHORED_MARKS",
+        "message": "Authored marks (index:type:playItem:time:duration, 45 kHz): 0:1:0:524280:0",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_FINAL_MARK",
+        "message": "Resolved 1 entry marks from 1 authored marks. Final entry mark 0 references play item 0, timestamp 524280, duration 0; playlist start 0, playlist end 2702699, distance from end 2702699 ticks (45 kHz).",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_EXTENSION_UNSUPPORTED",
+        "message": "Playlist declares unsupported MPLS extension entry type 3.5; its semantics are not represented in the manifest.",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=0,clips=[00278@0],in=524280,out=3226979,connection=1,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=1,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=2,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=3,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=4,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=5,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=6,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=7,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=8,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=9,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=10,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=11,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=12,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=13,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=14,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=15,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=16,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=17,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=18,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=19,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=20,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=21,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=22,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=23,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=24,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=25,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=26,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=27,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=28,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=29,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=30,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=31,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=32,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=33,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=34,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=35,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=36,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=37,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=38,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=39,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=40,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=41,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=42,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=43,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=44,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=45,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=46,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=47,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=48,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=49,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=50,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=51,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=52,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=53,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=54,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=55,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=56,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=57,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=58,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=59,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=60,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=61,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=62,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=63,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=64,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=65,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=66,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=67,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=68,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=69,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=70,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=71,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=72,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=73,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=74,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=75,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=76,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=77,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=78,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=79,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=80,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=81,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=82,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=83,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=84,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=85,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=86,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=87,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=88,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=89,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=90,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=91,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=92,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=93,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=94,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=95,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=96,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=97,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=98,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=99,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=100,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=101,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=102,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=103,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=104,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=105,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=106,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=107,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=108,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=109,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=110,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=111,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=112,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=113,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=114,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=115,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=116,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=117,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=118,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=119,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=120,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=121,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=122,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=123,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=124,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=125,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=126,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=127,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=128,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=129,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=130,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=131,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=132,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=133,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=134,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=135,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=136,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=137,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=138,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=139,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=140,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=141,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=142,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=143,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=144,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=145,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=146,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=147,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=148,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=149,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=150,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=151,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=152,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=153,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=154,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=155,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=156,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=157,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=158,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=159,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=160,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=161,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=162,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=163,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=164,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=165,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=166,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=167,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=168,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=169,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=170,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=171,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=172,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=173,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=174,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=175,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=176,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=177,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=178,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=179,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=180,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=181,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=182,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=183,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=184,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=185,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=186,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=187,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=188,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=189,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=190,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=191,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=192,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=193,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=194,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=195,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=196,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=197,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=198,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=199,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=200,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=201,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=202,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=203,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=204,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=205,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=206,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=207,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=208,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=209,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=210,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=211,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=212,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=213,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=214,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=215,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=216,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=217,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=218,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=219,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=220,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=221,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=222,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=223,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=224,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=225,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=226,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=227,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=228,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=229,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=230,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=231,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=232,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=233,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=234,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=235,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=236,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=237,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=238,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=239,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=240,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=241,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=242,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=243,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=244,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=245,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=246,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=247,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=248,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=249,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=250,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=251,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=252,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=253,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=254,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=255,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=256,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=257,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=258,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=259,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=260,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=261,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=262,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=263,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=264,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=265,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=266,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=267,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=268,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=269,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=270,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=271,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=272,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=273,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=274,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=275,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=276,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=277,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=278,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=279,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=280,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=281,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=282,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=283,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=284,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=285,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=286,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=287,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=288,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=289,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=290,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=291,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=292,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=293,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=294,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=295,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=296,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=297,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=298,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]; item=299,clips=[00278@0],in=524280,out=3226979,connection=5,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_LOOP",
+        "message": "Playlist repeats play items; 299 repeated play item(s) are not emitted.",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_PRESENTATION_TIMING",
+        "message": "Mapped playlist part=none: playItemTicks=2702699,trailingClipTicks=0,presentationTicks=2702699 (45 kHz). Segment values are rounded seconds, alternate angles share a timeline: clip=00278,angle=,start=0,duration=60.059978",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_SPLIT_DECISION",
+        "message": "Split not evaluated: fewer than two play items.",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_TITLE_DUPLICATE",
+        "message": "Playlist plays the same as BDMV/PLAYLIST/00014.mpls and selects no stream it lacks, so it is not emitted as a separate title.",
+        "path": "BDMV/PLAYLIST/00012.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "MP023",
+        "message": "Unsupported MPLS ExtensionData entry type 3.5 was skipped",
+        "path": "BDMV/PLAYLIST/00012.mpls",
+        "byteOffset": 28898
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_AUTHORED_MARKS",
+        "message": "Authored marks (index:type:playItem:time:duration, 45 kHz): 0:1:0:524280:0",
+        "path": "BDMV/PLAYLIST/00014.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_FINAL_MARK",
+        "message": "Resolved 1 entry marks from 1 authored marks. Final entry mark 0 references play item 0, timestamp 524280, duration 0; playlist start 0, playlist end 2702699, distance from end 2702699 ticks (45 kHz).",
+        "path": "BDMV/PLAYLIST/00014.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_EXTENSION_UNSUPPORTED",
+        "message": "Playlist declares unsupported MPLS extension entry type 3.5; its semantics are not represented in the manifest.",
+        "path": "BDMV/PLAYLIST/00014.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=0,clips=[00278@0],in=524280,out=3226979,connection=1,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00278: start=524280,end=3226979,duration=2702699,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=3226979],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1]]]",
+        "path": "BDMV/PLAYLIST/00014.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_PRESENTATION_TIMING",
+        "message": "Mapped playlist part=none: playItemTicks=2702699,trailingClipTicks=0,presentationTicks=2702699 (45 kHz). Segment values are rounded seconds, alternate angles share a timeline: clip=00278,angle=,start=0,duration=60.059978",
+        "path": "BDMV/PLAYLIST/00014.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_SPLIT_DECISION",
+        "message": "Split not evaluated: fewer than two play items.",
+        "path": "BDMV/PLAYLIST/00014.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "MP023",
+        "message": "Unsupported MPLS ExtensionData entry type 3.5 was skipped",
+        "path": "BDMV/PLAYLIST/00014.mpls",
+        "byteOffset": 194
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_AUTHORED_MARKS",
+        "message": "Authored marks (index:type:playItem:time:duration, 45 kHz): 0:1:0:524280:0, 1:1:0:21231841:0",
+        "path": "BDMV/PLAYLIST/00451.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_FINAL_MARK",
+        "message": "Resolved 2 entry marks from 2 authored marks. Final entry mark 1 references play item 0, timestamp 21231841, duration 0; playlist start 20707561, playlist end 20718822, distance from end 11261 ticks (45 kHz).",
+        "path": "BDMV/PLAYLIST/00451.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_TERMINAL_SENTINEL_EXCLUDED",
+        "message": "Excluded a final entry mark 11261 ticks (45 kHz) before playlist end as a MakeMKV-style terminal chapter-end sentinel, not a legitimate chapter.",
+        "path": "BDMV/PLAYLIST/00451.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_EXTENSION_UNSUPPORTED",
+        "message": "Playlist declares unsupported MPLS extension entry type 3.5; its semantics are not represented in the manifest.",
+        "path": "BDMV/PLAYLIST/00451.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=0,clips=[00280@0],in=524280,out=21243102,connection=1,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/6/1],CLPI=[00280: start=524280,end=21243102,duration=20718822,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=21243102],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/6/1]]]",
+        "path": "BDMV/PLAYLIST/00451.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_PRESENTATION_TIMING",
+        "message": "Mapped playlist part=none: playItemTicks=20718822,trailingClipTicks=0,presentationTicks=20718822 (45 kHz). Segment values are rounded seconds, alternate angles share a timeline: clip=00280,angle=,start=0,duration=460.418267",
+        "path": "BDMV/PLAYLIST/00451.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_SPLIT_DECISION",
+        "message": "Split not evaluated: fewer than two play items.",
+        "path": "BDMV/PLAYLIST/00451.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "MP023",
+        "message": "Unsupported MPLS ExtensionData entry type 3.5 was skipped",
+        "path": "BDMV/PLAYLIST/00451.mpls",
+        "byteOffset": 208
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_AUTHORED_MARKS",
+        "message": "Authored marks (index:type:playItem:time:duration, 45 kHz): 0:1:0:524280:0, 1:1:0:7954828:0",
+        "path": "BDMV/PLAYLIST/00453.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_FINAL_MARK",
+        "message": "Resolved 2 entry marks from 2 authored marks. Final entry mark 1 references play item 0, timestamp 7954828, duration 0; playlist start 7430548, playlist end 7441809, distance from end 11261 ticks (45 kHz).",
+        "path": "BDMV/PLAYLIST/00453.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_TERMINAL_SENTINEL_EXCLUDED",
+        "message": "Excluded a final entry mark 11261 ticks (45 kHz) before playlist end as a MakeMKV-style terminal chapter-end sentinel, not a legitimate chapter.",
+        "path": "BDMV/PLAYLIST/00453.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_EXTENSION_UNSUPPORTED",
+        "message": "Playlist declares unsupported MPLS extension entry type 3.5; its semantics are not represented in the manifest.",
+        "path": "BDMV/PLAYLIST/00453.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=0,clips=[00282@0],in=524280,out=7966089,connection=1,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/6/1],CLPI=[00282: start=524280,end=7966089,duration=7441809,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=7966089],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/6/1]]]",
+        "path": "BDMV/PLAYLIST/00453.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_PRESENTATION_TIMING",
+        "message": "Mapped playlist part=none: playItemTicks=7441809,trailingClipTicks=0,presentationTicks=7441809 (45 kHz). Segment values are rounded seconds, alternate angles share a timeline: clip=00282,angle=,start=0,duration=165.373533",
+        "path": "BDMV/PLAYLIST/00453.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_SPLIT_DECISION",
+        "message": "Split not evaluated: fewer than two play items.",
+        "path": "BDMV/PLAYLIST/00453.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "MP023",
+        "message": "Unsupported MPLS ExtensionData entry type 3.5 was skipped",
+        "path": "BDMV/PLAYLIST/00453.mpls",
+        "byteOffset": 208
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_AUTHORED_MARKS",
+        "message": "Authored marks (index:type:playItem:time:duration, 45 kHz): 0:1:0:524280:0, 1:1:0:87143938:0",
+        "path": "BDMV/PLAYLIST/00460.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_FINAL_MARK",
+        "message": "Resolved 2 entry marks from 2 authored marks. Final entry mark 1 references play item 0, timestamp 87143938, duration 0; playlist start 86619658, playlist end 86630919, distance from end 11261 ticks (45 kHz).",
+        "path": "BDMV/PLAYLIST/00460.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_TERMINAL_SENTINEL_EXCLUDED",
+        "message": "Excluded a final entry mark 11261 ticks (45 kHz) before playlist end as a MakeMKV-style terminal chapter-end sentinel, not a legitimate chapter.",
+        "path": "BDMV/PLAYLIST/00460.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_EXTENSION_UNSUPPORTED",
+        "message": "Playlist declares unsupported MPLS extension entry type 3.5; its semantics are not represented in the manifest.",
+        "path": "BDMV/PLAYLIST/00460.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=0,clips=[00281@0],in=524280,out=87155199,connection=1,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1,Audio/1/4353:129/6/1],CLPI=[00281: start=524280,end=87155199,duration=86630919,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=87155199],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1,4353:129/6/1,4608:144//,4609:144//]]]",
+        "path": "BDMV/PLAYLIST/00460.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_PRESENTATION_TIMING",
+        "message": "Mapped playlist part=none: playItemTicks=86630919,trailingClipTicks=0,presentationTicks=86630919 (45 kHz). Segment values are rounded seconds, alternate angles share a timeline: clip=00281,angle=,start=0,duration=1925.131533",
+        "path": "BDMV/PLAYLIST/00460.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_SPLIT_DECISION",
+        "message": "Split not evaluated: fewer than two play items.",
+        "path": "BDMV/PLAYLIST/00460.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "MP023",
+        "message": "Unsupported MPLS ExtensionData entry type 3.5 was skipped",
+        "path": "BDMV/PLAYLIST/00460.mpls",
+        "byteOffset": 256
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_AUTHORED_MARKS",
+        "message": "Authored marks (index:type:playItem:time:duration, 45 kHz): 0:1:0:524280:0, 1:1:0:87143938:0",
+        "path": "BDMV/PLAYLIST/00461.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_FINAL_MARK",
+        "message": "Resolved 2 entry marks from 2 authored marks. Final entry mark 1 references play item 0, timestamp 87143938, duration 0; playlist start 86619658, playlist end 86630919, distance from end 11261 ticks (45 kHz).",
+        "path": "BDMV/PLAYLIST/00461.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_TERMINAL_SENTINEL_EXCLUDED",
+        "message": "Excluded a final entry mark 11261 ticks (45 kHz) before playlist end as a MakeMKV-style terminal chapter-end sentinel, not a legitimate chapter.",
+        "path": "BDMV/PLAYLIST/00461.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_EXTENSION_UNSUPPORTED",
+        "message": "Playlist declares unsupported MPLS extension entry type 3.5; its semantics are not represented in the manifest.",
+        "path": "BDMV/PLAYLIST/00461.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=0,clips=[00281@0],in=524280,out=87155199,connection=1,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:129/3/1],CLPI=[00281: start=524280,end=87155199,duration=86630919,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=87155199],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1,4353:129/6/1,4608:144//,4609:144//]]]",
+        "path": "BDMV/PLAYLIST/00461.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_PRESENTATION_TIMING",
+        "message": "Mapped playlist part=none: playItemTicks=86630919,trailingClipTicks=0,presentationTicks=86630919 (45 kHz). Segment values are rounded seconds, alternate angles share a timeline: clip=00281,angle=,start=0,duration=1925.131533",
+        "path": "BDMV/PLAYLIST/00461.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_SPLIT_DECISION",
+        "message": "Split not evaluated: fewer than two play items.",
+        "path": "BDMV/PLAYLIST/00461.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_TITLE_DUPLICATE",
+        "message": "Playlist plays the same as BDMV/PLAYLIST/00460.mpls and selects no stream it lacks, so it is not emitted as a separate title.",
+        "path": "BDMV/PLAYLIST/00461.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "MP023",
+        "message": "Unsupported MPLS ExtensionData entry type 3.5 was skipped",
+        "path": "BDMV/PLAYLIST/00461.mpls",
+        "byteOffset": 224
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_AUTHORED_MARKS",
+        "message": "Authored marks (index:type:playItem:time:duration, 45 kHz): 0:1:0:524280:0, 1:1:0:87143938:0",
+        "path": "BDMV/PLAYLIST/00462.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_FINAL_MARK",
+        "message": "Resolved 2 entry marks from 2 authored marks. Final entry mark 1 references play item 0, timestamp 87143938, duration 0; playlist start 86619658, playlist end 86630919, distance from end 11261 ticks (45 kHz).",
+        "path": "BDMV/PLAYLIST/00462.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_TERMINAL_SENTINEL_EXCLUDED",
+        "message": "Excluded a final entry mark 11261 ticks (45 kHz) before playlist end as a MakeMKV-style terminal chapter-end sentinel, not a legitimate chapter.",
+        "path": "BDMV/PLAYLIST/00462.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_EXTENSION_UNSUPPORTED",
+        "message": "Playlist declares unsupported MPLS extension entry type 3.5; its semantics are not represented in the manifest.",
+        "path": "BDMV/PLAYLIST/00462.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=0,clips=[00281@0],in=524280,out=87155199,connection=1,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4353:129/6/1],CLPI=[00281: start=524280,end=87155199,duration=86630919,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=87155199],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:129/3/1,4353:129/6/1,4608:144//,4609:144//]]]",
+        "path": "BDMV/PLAYLIST/00462.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_PRESENTATION_TIMING",
+        "message": "Mapped playlist part=none: playItemTicks=86630919,trailingClipTicks=0,presentationTicks=86630919 (45 kHz). Segment values are rounded seconds, alternate angles share a timeline: clip=00281,angle=,start=0,duration=1925.131533",
+        "path": "BDMV/PLAYLIST/00462.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_SPLIT_DECISION",
+        "message": "Split not evaluated: fewer than two play items.",
+        "path": "BDMV/PLAYLIST/00462.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_TITLE_DUPLICATE",
+        "message": "Playlist plays the same as BDMV/PLAYLIST/00460.mpls and selects no stream it lacks, so it is not emitted as a separate title.",
+        "path": "BDMV/PLAYLIST/00462.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "MP023",
+        "message": "Unsupported MPLS ExtensionData entry type 3.5 was skipped",
+        "path": "BDMV/PLAYLIST/00462.mpls",
+        "byteOffset": 224
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_AUTHORED_MARKS",
+        "message": "Authored marks (index:type:playItem:time:duration, 45 kHz): 0:1:0:524280:0, 1:1:0:18737475:0, 2:1:0:30190166:0, 3:1:0:51642847:0, 4:1:0:66030971:0, 5:1:0:80576752:0, 6:1:0:98270053:0, 7:1:0:123093601:0, 8:1:0:133108606:0, 9:1:0:147975333:0, 10:1:0:167427266:0, 11:1:0:183213661:0, 12:1:0:198973781:0, 13:1:0:209491788:0, 14:1:0:232686210:0, 15:1:0:254033786:0, 16:1:0:283301775:0",
+        "path": "BDMV/PLAYLIST/00800.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_FINAL_MARK",
+        "message": "Resolved 17 entry marks from 17 authored marks. Final entry mark 16 references play item 0, timestamp 283301775, duration 0; playlist start 282777495, playlist end 282788755, distance from end 11260 ticks (45 kHz).",
+        "path": "BDMV/PLAYLIST/00800.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_CHAPTER_TERMINAL_SENTINEL_EXCLUDED",
+        "message": "Excluded a final entry mark 11260 ticks (45 kHz) before playlist end as a MakeMKV-style terminal chapter-end sentinel, not a legitimate chapter.",
+        "path": "BDMV/PLAYLIST/00800.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_EXTENSION_UNSUPPORTED",
+        "message": "Playlist declares unsupported MPLS extension entry type 3.5; its semantics are not represented in the manifest.",
+        "path": "BDMV/PLAYLIST/00800.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_AUTHORED_EVIDENCE",
+        "message": "Original playlist evidence before loop/tail/split rules; times are 45 kHz ticks, stream values are numeric codec/format/rate codes. PlaybackType=1,stereoRelationships=0,subPaths=0,extensionSubPaths=0. item=0,clips=[00279@0],in=524280,out=283313035,connection=1,still=0,multiAngle=False,STN=[Video/1/4113:36/8/1,Audio/1/4352:131/6/1,Audio/1/4353:129/6/1],CLPI=[00279: start=524280,end=283313035,duration=282788755,stcCount=1,STC=[atc=0,offsetStcId=0,stcIndex=0,start=524280,end=283313035],programStreams=[program=0,packetStart=0,streams=[4113:36/8/1,4352:131/6/1,4353:129/6/1,4768:144//,4769:144//]]]",
+        "path": "BDMV/PLAYLIST/00800.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_PRESENTATION_TIMING",
+        "message": "Mapped playlist part=none: playItemTicks=282788755,trailingClipTicks=0,presentationTicks=282788755 (45 kHz). Segment values are rounded seconds, alternate angles share a timeline: clip=00279,angle=,start=0,duration=6284.194556",
+        "path": "BDMV/PLAYLIST/00800.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_PLAYLIST_SPLIT_DECISION",
+        "message": "Split not evaluated: fewer than two play items.",
+        "path": "BDMV/PLAYLIST/00800.mpls"
+      },
+      {
+        "severity": "info",
+        "code": "MP023",
+        "message": "Unsupported MPLS ExtensionData entry type 3.5 was skipped",
+        "path": "BDMV/PLAYLIST/00800.mpls",
+        "byteOffset": 466
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_STREAM_TITLE_ATTRIBUTED",
+        "message": "Attributed BDMV/PLAYLIST/00000.mpls (part none) to clip 00000: one full-clip segment, no alternate angle or stereoscopic pairing, 1 chapter mark(s) removed; played seconds=9.008978, clip seconds=9.008978.",
+        "path": "BDMV/STREAM/00000.m2ts"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_STREAM_TITLE_ATTRIBUTED",
+        "message": "Attributed BDMV/PLAYLIST/00005.mpls (part none) to clip 00004: one full-clip segment, no alternate angle or stereoscopic pairing, 1 chapter mark(s) removed; played seconds=5.004978, clip seconds=5.004978.",
+        "path": "BDMV/STREAM/00004.m2ts"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_STREAM_TITLE_ATTRIBUTED",
+        "message": "Attributed BDMV/PLAYLIST/00001.mpls (part none) to clip 00277: one full-clip segment, no alternate angle or stereoscopic pairing, 1 chapter mark(s) removed; played seconds=10.427067, clip seconds=10.427067.",
+        "path": "BDMV/STREAM/00277.m2ts"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_STREAM_TITLE_ATTRIBUTED",
+        "message": "Attributed BDMV/PLAYLIST/00014.mpls (part none) to clip 00278: one full-clip segment, no alternate angle or stereoscopic pairing, 1 chapter mark(s) removed; played seconds=60.059978, clip seconds=60.059978.",
+        "path": "BDMV/STREAM/00278.m2ts"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_STREAM_TITLE_ATTRIBUTED",
+        "message": "Attributed BDMV/PLAYLIST/00451.mpls (part none) to clip 00280: one full-clip segment, no alternate angle or stereoscopic pairing, 1 chapter mark(s) removed; played seconds=460.418267, clip seconds=460.418267.",
+        "path": "BDMV/STREAM/00280.m2ts"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_STREAM_TITLE_ATTRIBUTED",
+        "message": "Attributed BDMV/PLAYLIST/00460.mpls (part none) to clip 00281: one full-clip segment, no alternate angle or stereoscopic pairing, 1 chapter mark(s) removed; played seconds=1925.131533, clip seconds=1925.131533.",
+        "path": "BDMV/STREAM/00281.m2ts"
+      },
+      {
+        "severity": "info",
+        "code": "ODM_BD_STREAM_TITLE_ATTRIBUTED",
+        "message": "Attributed BDMV/PLAYLIST/00453.mpls (part none) to clip 00282: one full-clip segment, no alternate angle or stereoscopic pairing, 1 chapter mark(s) removed; played seconds=165.373533, clip seconds=165.373533.",
+        "path": "BDMV/STREAM/00282.m2ts"
+      }
+    ]
+  }
+}
