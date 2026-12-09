@@ -1,0 +1,475 @@
+{
+  "$schema": "https://schemas.thediscdb.com/optical-disc-manifest/v1/optical-disc-manifest.schema.json",
+  "schemaVersion": 1,
+  "producer": {
+    "name": "thediscdb",
+    "version": "1.0.0\u002B1586b553481eb643f511ae5fe2ea9266a13d5883",
+    "uri": "https://thediscdb.com/"
+  },
+  "disc": {
+    "format": "dvd",
+    "identifiers": [
+      {
+        "kind": "dvd-disc-id",
+        "value": "FBA1ED8726B598DD72905CA5F96D1330"
+      },
+      {
+        "kind": "matrix256",
+        "value": "b5959fb95a40a0619d8a1c69cc4d1635ebc5106da3c2945a96c887cf8af0f5b9"
+      },
+      {
+        "kind": "thediscdb-content-hash",
+        "value": "CCF685B7871AF806A23E52412093E7E3"
+      }
+    ],
+    "files": [
+      {
+        "path": "VIDEO_TS/VIDEO_TS.BUP",
+        "sizeBytes": 16384
+      },
+      {
+        "path": "VIDEO_TS/VIDEO_TS.IFO",
+        "sizeBytes": 16384
+      },
+      {
+        "path": "VIDEO_TS/VIDEO_TS.VOB",
+        "sizeBytes": 307200
+      },
+      {
+        "path": "VIDEO_TS/VTS_01_0.BUP",
+        "sizeBytes": 18432
+      },
+      {
+        "path": "VIDEO_TS/VTS_01_0.IFO",
+        "sizeBytes": 18432
+      },
+      {
+        "path": "VIDEO_TS/VTS_01_0.VOB",
+        "sizeBytes": 231424
+      },
+      {
+        "path": "VIDEO_TS/VTS_01_1.VOB",
+        "sizeBytes": 10240
+      },
+      {
+        "path": "VIDEO_TS/VTS_02_0.BUP",
+        "sizeBytes": 83968
+      },
+      {
+        "path": "VIDEO_TS/VTS_02_0.IFO",
+        "sizeBytes": 83968
+      },
+      {
+        "path": "VIDEO_TS/VTS_02_0.VOB",
+        "sizeBytes": 1462272
+      },
+      {
+        "path": "VIDEO_TS/VTS_02_1.VOB",
+        "sizeBytes": 1073709056
+      },
+      {
+        "path": "VIDEO_TS/VTS_02_2.VOB",
+        "sizeBytes": 1073709056
+      },
+      {
+        "path": "VIDEO_TS/VTS_02_3.VOB",
+        "sizeBytes": 1073709056
+      },
+      {
+        "path": "VIDEO_TS/VTS_02_4.VOB",
+        "sizeBytes": 1073709056
+      },
+      {
+        "path": "VIDEO_TS/VTS_02_5.VOB",
+        "sizeBytes": 1073709056
+      },
+      {
+        "path": "VIDEO_TS/VTS_02_6.VOB",
+        "sizeBytes": 1073709056
+      },
+      {
+        "path": "VIDEO_TS/VTS_02_7.VOB",
+        "sizeBytes": 1073709056
+      },
+      {
+        "path": "VIDEO_TS/VTS_02_8.VOB",
+        "sizeBytes": 1843200
+      },
+      {
+        "path": "VIDEO_TS/VTS_03_0.BUP",
+        "sizeBytes": 18432
+      },
+      {
+        "path": "VIDEO_TS/VTS_03_0.IFO",
+        "sizeBytes": 18432
+      },
+      {
+        "path": "VIDEO_TS/VTS_03_0.VOB",
+        "sizeBytes": 231424
+      },
+      {
+        "path": "VIDEO_TS/VTS_03_1.VOB",
+        "sizeBytes": 148375552
+      }
+    ],
+    "titles": [
+      {
+        "source": {
+          "titleSet": 2,
+          "title": 1,
+          "titleSetTitle": 1
+        },
+        "durationSeconds": 7391.345679,
+        "sizeBytes": 7517806592,
+        "chapters": [
+          {
+            "startSeconds": 0,
+            "durationSeconds": 791.668335
+          },
+          {
+            "startSeconds": 791.668335,
+            "durationSeconds": 304.867534
+          },
+          {
+            "startSeconds": 1096.535869,
+            "durationSeconds": 634.468135
+          },
+          {
+            "startSeconds": 1731.004004,
+            "durationSeconds": 500.167835
+          },
+          {
+            "startSeconds": 2231.171838,
+            "durationSeconds": 267
+          },
+          {
+            "startSeconds": 2498.171838,
+            "durationSeconds": 497
+          },
+          {
+            "startSeconds": 2995.171838,
+            "durationSeconds": 670.867534
+          },
+          {
+            "startSeconds": 3666.039373,
+            "durationSeconds": 344.867534
+          },
+          {
+            "startSeconds": 4010.906907,
+            "durationSeconds": 683.700701
+          },
+          {
+            "startSeconds": 4694.607608,
+            "durationSeconds": 563.167835
+          },
+          {
+            "startSeconds": 5257.775442,
+            "durationSeconds": 514.834167
+          },
+          {
+            "startSeconds": 5772.60961,
+            "durationSeconds": 444.5005
+          },
+          {
+            "startSeconds": 6217.11011,
+            "durationSeconds": 714.834167
+          },
+          {
+            "startSeconds": 6931.944278,
+            "durationSeconds": 199.834168
+          },
+          {
+            "startSeconds": 7131.778445,
+            "durationSeconds": 259.567234
+          }
+        ],
+        "segments": [
+          {
+            "clip": "1.1",
+            "startSeconds": 0,
+            "durationSeconds": 2,
+            "cell": 1
+          },
+          {
+            "clip": "2.1",
+            "startSeconds": 2,
+            "durationSeconds": 129.700701,
+            "cell": 2
+          },
+          {
+            "clip": "3.1",
+            "startSeconds": 131.700701,
+            "durationSeconds": 418.800801,
+            "cell": 3
+          },
+          {
+            "clip": "4.1",
+            "startSeconds": 550.501502,
+            "durationSeconds": 241.166833,
+            "cell": 4
+          },
+          {
+            "clip": "4.2",
+            "startSeconds": 791.668335,
+            "durationSeconds": 304.867534,
+            "cell": 5
+          },
+          {
+            "clip": "4.3",
+            "startSeconds": 1096.535869,
+            "durationSeconds": 30.333667,
+            "cell": 6
+          },
+          {
+            "clip": "5.1",
+            "startSeconds": 1126.869536,
+            "durationSeconds": 433.967634,
+            "cell": 7
+          },
+          {
+            "clip": "6.1",
+            "startSeconds": 1560.83717,
+            "durationSeconds": 170.166833,
+            "cell": 8
+          },
+          {
+            "clip": "6.2",
+            "startSeconds": 1731.004004,
+            "durationSeconds": 250.533867,
+            "cell": 9
+          },
+          {
+            "clip": "7.1",
+            "startSeconds": 1981.537871,
+            "durationSeconds": 249.633967,
+            "cell": 10
+          },
+          {
+            "clip": "7.2",
+            "startSeconds": 2231.171838,
+            "durationSeconds": 267,
+            "cell": 11
+          },
+          {
+            "clip": "8.1",
+            "startSeconds": 2498.171838,
+            "durationSeconds": 497,
+            "cell": 12
+          },
+          {
+            "clip": "9.1",
+            "startSeconds": 2995.171838,
+            "durationSeconds": 232.033367,
+            "cell": 13
+          },
+          {
+            "clip": "10.1",
+            "startSeconds": 3227.205205,
+            "durationSeconds": 359.166833,
+            "cell": 14
+          },
+          {
+            "clip": "11.1",
+            "startSeconds": 3586.372039,
+            "durationSeconds": 79.667334,
+            "cell": 15
+          },
+          {
+            "clip": "11.2",
+            "startSeconds": 3666.039373,
+            "durationSeconds": 326.033367,
+            "cell": 16
+          },
+          {
+            "clip": "12.1",
+            "startSeconds": 3992.072739,
+            "durationSeconds": 18.834167,
+            "cell": 17
+          },
+          {
+            "clip": "12.2",
+            "startSeconds": 4010.906907,
+            "durationSeconds": 385.367034,
+            "cell": 18
+          },
+          {
+            "clip": "13.1",
+            "startSeconds": 4396.273941,
+            "durationSeconds": 298.333667,
+            "cell": 19
+          },
+          {
+            "clip": "13.2",
+            "startSeconds": 4694.607608,
+            "durationSeconds": 31.3003,
+            "cell": 20
+          },
+          {
+            "clip": "14.1",
+            "startSeconds": 4725.907908,
+            "durationSeconds": 371.5005,
+            "cell": 21
+          },
+          {
+            "clip": "15.1",
+            "startSeconds": 5097.408408,
+            "durationSeconds": 160.367034,
+            "cell": 22
+          },
+          {
+            "clip": "15.2",
+            "startSeconds": 5257.775442,
+            "durationSeconds": 281.533867,
+            "cell": 23
+          },
+          {
+            "clip": "16.1",
+            "startSeconds": 5539.309309,
+            "durationSeconds": 233.3003,
+            "cell": 24
+          },
+          {
+            "clip": "16.2",
+            "startSeconds": 5772.60961,
+            "durationSeconds": 123.500501,
+            "cell": 25
+          },
+          {
+            "clip": "17.1",
+            "startSeconds": 5896.11011,
+            "durationSeconds": 321,
+            "cell": 26
+          },
+          {
+            "clip": "17.2",
+            "startSeconds": 6217.11011,
+            "durationSeconds": 89.367034,
+            "cell": 27
+          },
+          {
+            "clip": "18.1",
+            "startSeconds": 6306.477144,
+            "durationSeconds": 403.333667,
+            "cell": 28
+          },
+          {
+            "clip": "19.1",
+            "startSeconds": 6709.810811,
+            "durationSeconds": 222.133467,
+            "cell": 29
+          },
+          {
+            "clip": "19.2",
+            "startSeconds": 6931.944278,
+            "durationSeconds": 199.834168,
+            "cell": 30
+          },
+          {
+            "clip": "19.3",
+            "startSeconds": 7131.778445,
+            "durationSeconds": 55.166834,
+            "cell": 31
+          },
+          {
+            "clip": "20.1",
+            "startSeconds": 7186.945279,
+            "durationSeconds": 204.4004,
+            "cell": 32
+          }
+        ],
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2",
+            "category": "video",
+            "line21ClosedCaptionFields": [
+              1
+            ],
+            "resolution": "720x480",
+            "aspectRatio": "16:9",
+            "frameRate": 29.97
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "language": "en",
+            "audioLayout": "5.1"
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "language": "en",
+            "audioLayout": "stereo"
+          },
+          {
+            "type": "subtitle",
+            "codec": "RLE",
+            "category": "subpicture",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "source": {
+          "titleSet": 3,
+          "title": 2,
+          "titleSetTitle": 1
+        },
+        "durationSeconds": 164.700701,
+        "sizeBytes": 148375552,
+        "chapters": [
+          {
+            "startSeconds": 0,
+            "durationSeconds": 164.2002
+          },
+          {
+            "startSeconds": 164.2002,
+            "durationSeconds": 0.500501
+          }
+        ],
+        "segments": [
+          {
+            "clip": "1.1",
+            "startSeconds": 0,
+            "durationSeconds": 164.2002,
+            "cell": 1
+          },
+          {
+            "clip": "2.1",
+            "startSeconds": 164.2002,
+            "durationSeconds": 0.500501,
+            "cell": 2
+          }
+        ],
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2",
+            "category": "video",
+            "resolution": "720x480",
+            "aspectRatio": "16:9",
+            "frameRate": 29.97
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "language": "en",
+            "audioLayout": "stereo"
+          }
+        ]
+      }
+    ]
+  },
+  "extensions": {
+    "thediscdb.optical-disc-manifest/scan-diagnostics": [
+      {
+        "severity": "info",
+        "code": "ODM_DVD_TITLE_SKIPPED",
+        "message": "Logical title 3 is omitted because its cells declare no whole seconds, which MakeMKV treats as a fake title."
+      }
+    ]
+  }
+}
