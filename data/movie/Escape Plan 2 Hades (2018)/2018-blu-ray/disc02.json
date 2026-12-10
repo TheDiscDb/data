@@ -1,0 +1,112 @@
+{
+  "Index": 2,
+  "Slug": "dvd",
+  "Name": "DVD",
+  "Format": "DVD",
+  "ContentHash": "2807E59938C3744E93BA16487907CDF9",
+  "GlobalDiscId": "FE16E42C76F2EAA4BE41B0800A33FF19",
+  "Fingerprint": "adfff1cf377250c4166123aa8286223be3f9fd3ab13066d3e07862bb927a5f91",
+  "Titles": [
+    {
+      "Index": 0,
+      "SourceFile": "01",
+      "SegmentMap": "1,2",
+      "Duration": "0:00:15",
+      "Size": 12408832,
+      "DisplaySize": "11.8 MB",
+      "Tracks": [
+        {
+          "Index": 0,
+          "Name": "MPEG-2",
+          "Type": "Video",
+          "Resolution": "720x480",
+          "AspectRatio": "16:9"
+        }
+      ]
+    },
+    {
+      "Index": 1,
+      "SourceFile": "02",
+      "SegmentMap": "1,2,3,4,5",
+      "Duration": "0:08:58",
+      "Size": 432857088,
+      "DisplaySize": "412.8 MB",
+      "Tracks": [
+        {
+          "Index": 0,
+          "Name": "MPEG-2",
+          "Type": "Video",
+          "Resolution": "720x480",
+          "AspectRatio": "16:9"
+        },
+        {
+          "Index": 1,
+          "Name": "Dolby Digital",
+          "Type": "Audio",
+          "AudioType": "Surround 5.1",
+          "LanguageCode": "eng"
+        }
+      ]
+    },
+    {
+      "Index": 2,
+      "SourceFile": "04",
+      "SegmentMap": "1,2-9",
+      "Duration": "1:33:47",
+      "Size": 5981253632,
+      "DisplaySize": "5.5 GB",
+      "Item": {
+        "Title": "Escape Plan 2: Hades",
+        "Type": "MainMovie",
+        "Chapters": []
+      },
+      "Tracks": [
+        {
+          "Index": 0,
+          "Name": "MPEG-2",
+          "Type": "Video",
+          "Resolution": "720x480",
+          "AspectRatio": "16:9"
+        },
+        {
+          "Index": 1,
+          "Name": "Dolby Digital",
+          "Type": "Audio",
+          "AudioType": "Surround 5.1",
+          "LanguageCode": "eng"
+        },
+        {
+          "Index": 2,
+          "Name": "Dolby Digital",
+          "Type": "Audio",
+          "AudioType": "Surround 5.1",
+          "LanguageCode": "fra"
+        },
+        {
+          "Index": 3,
+          "Name": "Dvd Subtitles",
+          "Type": "Subtitles",
+          "LanguageCode": "eng"
+        },
+        {
+          "Index": 4,
+          "Name": "Dvd Subtitles",
+          "Type": "Subtitles",
+          "LanguageCode": "eng"
+        },
+        {
+          "Index": 5,
+          "Name": "Dvd Subtitles",
+          "Type": "Subtitles",
+          "LanguageCode": "fra"
+        },
+        {
+          "Index": 6,
+          "Name": "Dvd Subtitles",
+          "Type": "Subtitles",
+          "LanguageCode": "fra"
+        }
+      ]
+    }
+  ]
+}
