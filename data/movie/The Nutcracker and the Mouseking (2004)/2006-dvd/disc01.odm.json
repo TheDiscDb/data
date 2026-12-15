@@ -1,0 +1,283 @@
+{
+  "$schema": "https://schemas.thediscdb.com/optical-disc-manifest/v1/optical-disc-manifest.schema.json",
+  "schemaVersion": 1,
+  "producer": {
+    "name": "thediscdb",
+    "version": "1.0.0\u002B9b10349ce4f6de52d25fff84cb2a2c2bf156f3d8",
+    "uri": "https://thediscdb.com/"
+  },
+  "disc": {
+    "format": "dvd",
+    "identifiers": [
+      {
+        "kind": "dvd-disc-id",
+        "value": "2CF5985C3AC98C5BAE16D2CEDADC046F"
+      },
+      {
+        "kind": "matrix256",
+        "value": "7276ae3eafdd910d5df8c12949517b1e6cbf4d5582c9bf608d47795bb6cf92f7"
+      },
+      {
+        "kind": "thediscdb-content-hash",
+        "value": "7843E95D4221FC07EBEDE6464C354961"
+      }
+    ],
+    "files": [
+      {
+        "path": "VIDEO_TS/VIDEO_TS.BUP",
+        "sizeBytes": 12288
+      },
+      {
+        "path": "VIDEO_TS/VIDEO_TS.IFO",
+        "sizeBytes": 12288
+      },
+      {
+        "path": "VIDEO_TS/VIDEO_TS.VOB",
+        "sizeBytes": 2183168
+      },
+      {
+        "path": "VIDEO_TS/VTS_01_0.BUP",
+        "sizeBytes": 16384
+      },
+      {
+        "path": "VIDEO_TS/VTS_01_0.IFO",
+        "sizeBytes": 16384
+      },
+      {
+        "path": "VIDEO_TS/VTS_01_0.VOB",
+        "sizeBytes": 21417984
+      },
+      {
+        "path": "VIDEO_TS/VTS_01_1.VOB",
+        "sizeBytes": 2183168
+      },
+      {
+        "path": "VIDEO_TS/VTS_02_0.BUP",
+        "sizeBytes": 69632
+      },
+      {
+        "path": "VIDEO_TS/VTS_02_0.IFO",
+        "sizeBytes": 69632
+      },
+      {
+        "path": "VIDEO_TS/VTS_02_0.VOB",
+        "sizeBytes": 250992640
+      },
+      {
+        "path": "VIDEO_TS/VTS_02_1.VOB",
+        "sizeBytes": 1073502208
+      },
+      {
+        "path": "VIDEO_TS/VTS_02_2.VOB",
+        "sizeBytes": 1073721344
+      },
+      {
+        "path": "VIDEO_TS/VTS_02_3.VOB",
+        "sizeBytes": 1073393664
+      },
+      {
+        "path": "VIDEO_TS/VTS_02_4.VOB",
+        "sizeBytes": 1073735680
+      },
+      {
+        "path": "VIDEO_TS/VTS_02_5.VOB",
+        "sizeBytes": 68757504
+      }
+    ],
+    "titles": [
+      {
+        "source": {
+          "titleSet": 1,
+          "title": 1,
+          "titleSetTitle": 1
+        },
+        "durationSeconds": 1.24,
+        "sizeBytes": 1091584,
+        "chapters": [
+          {
+            "startSeconds": 0,
+            "durationSeconds": 1.24
+          }
+        ],
+        "segments": [
+          {
+            "clip": "2.1",
+            "startSeconds": 0,
+            "durationSeconds": 1.24,
+            "cell": 1
+          }
+        ],
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2",
+            "category": "video",
+            "resolution": "720x576",
+            "aspectRatio": "16:9",
+            "frameRate": 25
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "language": "en",
+            "audioLayout": "stereo"
+          }
+        ]
+      },
+      {
+        "source": {
+          "titleSet": 2,
+          "title": 2,
+          "titleSetTitle": 1
+        },
+        "durationSeconds": 4948,
+        "sizeBytes": 4235137024,
+        "chapters": [
+          {
+            "startSeconds": 0,
+            "durationSeconds": 422.76
+          },
+          {
+            "startSeconds": 422.76,
+            "durationSeconds": 949.2
+          },
+          {
+            "startSeconds": 1371.96,
+            "durationSeconds": 450.12
+          },
+          {
+            "startSeconds": 1822.08,
+            "durationSeconds": 770.8
+          },
+          {
+            "startSeconds": 2592.88,
+            "durationSeconds": 734.76
+          },
+          {
+            "startSeconds": 3327.64,
+            "durationSeconds": 583.68
+          },
+          {
+            "startSeconds": 3911.32,
+            "durationSeconds": 400.4
+          },
+          {
+            "startSeconds": 4311.72,
+            "durationSeconds": 636.28
+          }
+        ],
+        "segments": [
+          {
+            "clip": "2.1",
+            "startSeconds": 0,
+            "durationSeconds": 422.76,
+            "cell": 1
+          },
+          {
+            "clip": "2.2",
+            "startSeconds": 422.76,
+            "durationSeconds": 949.2,
+            "cell": 2
+          },
+          {
+            "clip": "2.3",
+            "startSeconds": 1371.96,
+            "durationSeconds": 450.12,
+            "cell": 3
+          },
+          {
+            "clip": "2.4",
+            "startSeconds": 1822.08,
+            "durationSeconds": 770.8,
+            "cell": 4
+          },
+          {
+            "clip": "2.5",
+            "startSeconds": 2592.88,
+            "durationSeconds": 734.76,
+            "cell": 5
+          },
+          {
+            "clip": "2.6",
+            "startSeconds": 3327.64,
+            "durationSeconds": 583.68,
+            "cell": 6
+          },
+          {
+            "clip": "2.7",
+            "startSeconds": 3911.32,
+            "durationSeconds": 400.4,
+            "cell": 7
+          },
+          {
+            "clip": "2.8",
+            "startSeconds": 4311.72,
+            "durationSeconds": 636.28,
+            "cell": 8
+          }
+        ],
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2",
+            "category": "video",
+            "resolution": "720x576",
+            "aspectRatio": "16:9",
+            "frameRate": 25
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "language": "en",
+            "audioLayout": "stereo"
+          }
+        ]
+      },
+      {
+        "source": {
+          "titleSet": 2,
+          "title": 3,
+          "titleSetTitle": 2
+        },
+        "durationSeconds": 140.44,
+        "sizeBytes": 127973376,
+        "chapters": [
+          {
+            "startSeconds": 0,
+            "durationSeconds": 140.44
+          }
+        ],
+        "segments": [
+          {
+            "clip": "1.1",
+            "startSeconds": 0,
+            "durationSeconds": 140.44,
+            "cell": 1
+          }
+        ],
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2",
+            "category": "video",
+            "resolution": "720x576",
+            "aspectRatio": "16:9",
+            "frameRate": 25
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "language": "en",
+            "audioLayout": "stereo"
+          }
+        ]
+      }
+    ]
+  },
+  "extensions": {
+    "thediscdb.optical-disc-manifest/scan-diagnostics": []
+  }
+}
