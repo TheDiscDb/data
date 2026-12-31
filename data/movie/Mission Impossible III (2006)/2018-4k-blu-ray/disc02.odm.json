@@ -1,0 +1,2352 @@
+{
+  "$schema": "https://schemas.thediscdb.com/optical-disc-manifest/v1/optical-disc-manifest.schema.json",
+  "schemaVersion": 1,
+  "producer": {
+    "name": "thediscdb",
+    "version": "1.0.0\u002Bab05bc08b3a780103ec369ffedc772ea4f56cf3d",
+    "uri": "https://thediscdb.com/"
+  },
+  "disc": {
+    "format": "blu-ray",
+    "identifiers": [
+      {
+        "kind": "aacs-disc-id",
+        "value": "EFE144B2FFFFE87245310A08C3EFEE9C38193F38"
+      },
+      {
+        "kind": "matrix256",
+        "value": "d6182f54492d8551284fbc1402c26d00a941fed798d84c31eeddca1adf318bec"
+      },
+      {
+        "kind": "thediscdb-content-hash",
+        "value": "E80E1FE88A4E37F648486F8B4D4546DA"
+      }
+    ],
+    "files": [
+      {
+        "path": "AACS/CPSUnit00001.cci",
+        "sizeBytes": 2048
+      },
+      {
+        "path": "AACS/Content000.cer",
+        "sizeBytes": 240
+      },
+      {
+        "path": "AACS/ContentHash000.tbl",
+        "sizeBytes": 975040
+      },
+      {
+        "path": "AACS/ContentRevocation.lst",
+        "sizeBytes": 1048576
+      },
+      {
+        "path": "AACS/DUPLICATE/CPSUnit00001.cci",
+        "sizeBytes": 2048
+      },
+      {
+        "path": "AACS/DUPLICATE/Content000.cer",
+        "sizeBytes": 240
+      },
+      {
+        "path": "AACS/DUPLICATE/ContentHash000.tbl",
+        "sizeBytes": 975040
+      },
+      {
+        "path": "AACS/DUPLICATE/ContentRevocation.lst",
+        "sizeBytes": 1048576
+      },
+      {
+        "path": "AACS/DUPLICATE/MKB_RO.inf",
+        "sizeBytes": 1048576
+      },
+      {
+        "path": "AACS/DUPLICATE/MKB_RW.inf",
+        "sizeBytes": 1048576
+      },
+      {
+        "path": "AACS/DUPLICATE/Unit_Key_RO.inf",
+        "sizeBytes": 65536
+      },
+      {
+        "path": "AACS/DUPLICATE/mcmf.xml",
+        "sizeBytes": 2694
+      },
+      {
+        "path": "AACS/MKB_RO.inf",
+        "sizeBytes": 1048576
+      },
+      {
+        "path": "AACS/MKB_RW.inf",
+        "sizeBytes": 1048576
+      },
+      {
+        "path": "AACS/Unit_Key_RO.inf",
+        "sizeBytes": 65536
+      },
+      {
+        "path": "AACS/mcmf.xml",
+        "sizeBytes": 2694
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00000.clpi",
+        "sizeBytes": 472
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00001.clpi",
+        "sizeBytes": 1244
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00003.clpi",
+        "sizeBytes": 70792
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00019.clpi",
+        "sizeBytes": 392
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00020.clpi",
+        "sizeBytes": 392
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00021.clpi",
+        "sizeBytes": 392
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00022.clpi",
+        "sizeBytes": 392
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00023.clpi",
+        "sizeBytes": 392
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00024.clpi",
+        "sizeBytes": 392
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00025.clpi",
+        "sizeBytes": 448
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00027.clpi",
+        "sizeBytes": 292
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00028.clpi",
+        "sizeBytes": 1112
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00029.clpi",
+        "sizeBytes": 1100
+      },
+      {
+        "path": "BDMV/BACKUP/CLIPINF/00030.clpi",
+        "sizeBytes": 292
+      },
+      {
+        "path": "BDMV/BACKUP/MovieObject.bdmv",
+        "sizeBytes": 23982
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00000.mpls",
+        "sizeBytes": 170
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00001.mpls",
+        "sizeBytes": 184
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00003.mpls",
+        "sizeBytes": 590
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00020.mpls",
+        "sizeBytes": 184
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00021.mpls",
+        "sizeBytes": 170
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00022.mpls",
+        "sizeBytes": 170
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00023.mpls",
+        "sizeBytes": 170
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00024.mpls",
+        "sizeBytes": 170
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00025.mpls",
+        "sizeBytes": 170
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00026.mpls",
+        "sizeBytes": 170
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00027.mpls",
+        "sizeBytes": 170
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00028.mpls",
+        "sizeBytes": 22738
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00029.mpls",
+        "sizeBytes": 282
+      },
+      {
+        "path": "BDMV/BACKUP/PLAYLIST/00030.mpls",
+        "sizeBytes": 282
+      },
+      {
+        "path": "BDMV/BACKUP/index.bdmv",
+        "sizeBytes": 276
+      },
+      {
+        "path": "BDMV/CLIPINF/00000.clpi",
+        "sizeBytes": 472
+      },
+      {
+        "path": "BDMV/CLIPINF/00001.clpi",
+        "sizeBytes": 1244
+      },
+      {
+        "path": "BDMV/CLIPINF/00003.clpi",
+        "sizeBytes": 70792
+      },
+      {
+        "path": "BDMV/CLIPINF/00019.clpi",
+        "sizeBytes": 392
+      },
+      {
+        "path": "BDMV/CLIPINF/00020.clpi",
+        "sizeBytes": 392
+      },
+      {
+        "path": "BDMV/CLIPINF/00021.clpi",
+        "sizeBytes": 392
+      },
+      {
+        "path": "BDMV/CLIPINF/00022.clpi",
+        "sizeBytes": 392
+      },
+      {
+        "path": "BDMV/CLIPINF/00023.clpi",
+        "sizeBytes": 392
+      },
+      {
+        "path": "BDMV/CLIPINF/00024.clpi",
+        "sizeBytes": 392
+      },
+      {
+        "path": "BDMV/CLIPINF/00025.clpi",
+        "sizeBytes": 448
+      },
+      {
+        "path": "BDMV/CLIPINF/00027.clpi",
+        "sizeBytes": 292
+      },
+      {
+        "path": "BDMV/CLIPINF/00028.clpi",
+        "sizeBytes": 1112
+      },
+      {
+        "path": "BDMV/CLIPINF/00029.clpi",
+        "sizeBytes": 1100
+      },
+      {
+        "path": "BDMV/CLIPINF/00030.clpi",
+        "sizeBytes": 292
+      },
+      {
+        "path": "BDMV/MovieObject.bdmv",
+        "sizeBytes": 23982
+      },
+      {
+        "path": "BDMV/PLAYLIST/00000.mpls",
+        "sizeBytes": 170
+      },
+      {
+        "path": "BDMV/PLAYLIST/00001.mpls",
+        "sizeBytes": 184
+      },
+      {
+        "path": "BDMV/PLAYLIST/00003.mpls",
+        "sizeBytes": 590
+      },
+      {
+        "path": "BDMV/PLAYLIST/00020.mpls",
+        "sizeBytes": 184
+      },
+      {
+        "path": "BDMV/PLAYLIST/00021.mpls",
+        "sizeBytes": 170
+      },
+      {
+        "path": "BDMV/PLAYLIST/00022.mpls",
+        "sizeBytes": 170
+      },
+      {
+        "path": "BDMV/PLAYLIST/00023.mpls",
+        "sizeBytes": 170
+      },
+      {
+        "path": "BDMV/PLAYLIST/00024.mpls",
+        "sizeBytes": 170
+      },
+      {
+        "path": "BDMV/PLAYLIST/00025.mpls",
+        "sizeBytes": 170
+      },
+      {
+        "path": "BDMV/PLAYLIST/00026.mpls",
+        "sizeBytes": 170
+      },
+      {
+        "path": "BDMV/PLAYLIST/00027.mpls",
+        "sizeBytes": 170
+      },
+      {
+        "path": "BDMV/PLAYLIST/00028.mpls",
+        "sizeBytes": 22738
+      },
+      {
+        "path": "BDMV/PLAYLIST/00029.mpls",
+        "sizeBytes": 282
+      },
+      {
+        "path": "BDMV/PLAYLIST/00030.mpls",
+        "sizeBytes": 282
+      },
+      {
+        "path": "BDMV/STREAM/00000.m2ts",
+        "sizeBytes": 37085184
+      },
+      {
+        "path": "BDMV/STREAM/00001.m2ts",
+        "sizeBytes": 157519872
+      },
+      {
+        "path": "BDMV/STREAM/00003.m2ts",
+        "sizeBytes": 23152963584
+      },
+      {
+        "path": "BDMV/STREAM/00019.m2ts",
+        "sizeBytes": 10364928
+      },
+      {
+        "path": "BDMV/STREAM/00020.m2ts",
+        "sizeBytes": 11341824
+      },
+      {
+        "path": "BDMV/STREAM/00021.m2ts",
+        "sizeBytes": 11163648
+      },
+      {
+        "path": "BDMV/STREAM/00022.m2ts",
+        "sizeBytes": 9916416
+      },
+      {
+        "path": "BDMV/STREAM/00023.m2ts",
+        "sizeBytes": 10242048
+      },
+      {
+        "path": "BDMV/STREAM/00024.m2ts",
+        "sizeBytes": 10383360
+      },
+      {
+        "path": "BDMV/STREAM/00025.m2ts",
+        "sizeBytes": 10248192
+      },
+      {
+        "path": "BDMV/STREAM/00027.m2ts",
+        "sizeBytes": 5296128
+      },
+      {
+        "path": "BDMV/STREAM/00028.m2ts",
+        "sizeBytes": 263104512
+      },
+      {
+        "path": "BDMV/STREAM/00029.m2ts",
+        "sizeBytes": 264689664
+      },
+      {
+        "path": "BDMV/STREAM/00030.m2ts",
+        "sizeBytes": 5320704
+      },
+      {
+        "path": "BDMV/index.bdmv",
+        "sizeBytes": 276
+      }
+    ],
+    "titles": [
+      {
+        "source": {
+          "path": "BDMV/PLAYLIST/00003.mpls"
+        },
+        "durationSeconds": 7524.517,
+        "sizeBytes": 23152963584,
+        "chapters": [
+          {
+            "startSeconds": 0,
+            "durationSeconds": 242.450533
+          },
+          {
+            "startSeconds": 242.450533,
+            "durationSeconds": 535.409867
+          },
+          {
+            "startSeconds": 777.8604,
+            "durationSeconds": 500.208044
+          },
+          {
+            "startSeconds": 1278.068444,
+            "durationSeconds": 314.230578
+          },
+          {
+            "startSeconds": 1592.299022,
+            "durationSeconds": 384.175467
+          },
+          {
+            "startSeconds": 1976.474489,
+            "durationSeconds": 394.018622
+          },
+          {
+            "startSeconds": 2370.493111,
+            "durationSeconds": 445.945511
+          },
+          {
+            "startSeconds": 2816.438622,
+            "durationSeconds": 287.870911
+          },
+          {
+            "startSeconds": 3104.309533,
+            "durationSeconds": 350.558533
+          },
+          {
+            "startSeconds": 3454.868067,
+            "durationSeconds": 274.107178
+          },
+          {
+            "startSeconds": 3728.975244,
+            "durationSeconds": 417.667244
+          },
+          {
+            "startSeconds": 4146.642489,
+            "durationSeconds": 552.593711
+          },
+          {
+            "startSeconds": 4699.2362,
+            "durationSeconds": 312.145156
+          },
+          {
+            "startSeconds": 5011.381356,
+            "durationSeconds": 243.7018
+          },
+          {
+            "startSeconds": 5255.083156,
+            "durationSeconds": 392.9342
+          },
+          {
+            "startSeconds": 5648.017356,
+            "durationSeconds": 515.4316
+          },
+          {
+            "startSeconds": 6163.448956,
+            "durationSeconds": 507.381867
+          },
+          {
+            "startSeconds": 6670.830822,
+            "durationSeconds": 377.001622
+          },
+          {
+            "startSeconds": 7047.832444,
+            "durationSeconds": 476.684556
+          }
+        ],
+        "segments": [
+          {
+            "clip": "00003",
+            "startSeconds": 0,
+            "durationSeconds": 7524.517
+          }
+        ],
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 6,
+            "rateCode": 1,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 6,
+            "rateCode": 1,
+            "language": "eng",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4353,
+            "codingTypeCode": 129,
+            "formatCode": 6,
+            "rateCode": 1,
+            "language": "fra",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4354,
+            "codingTypeCode": 129,
+            "formatCode": 6,
+            "rateCode": 1,
+            "language": "spa",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4355,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4608,
+            "codingTypeCode": 144,
+            "language": "eng"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4609,
+            "codingTypeCode": 144,
+            "language": "eng"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4610,
+            "codingTypeCode": 144,
+            "language": "fra"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4611,
+            "codingTypeCode": 144,
+            "language": "spa"
+          },
+          {
+            "type": "menu",
+            "codec": "Interactive Graphics",
+            "category": "interactiveGraphics",
+            "pid": 5120,
+            "codingTypeCode": 145,
+            "language": "eng"
+          }
+        ]
+      },
+      {
+        "source": {
+          "path": "BDMV/PLAYLIST/00028.mpls"
+        },
+        "durationSeconds": 123.790311,
+        "sizeBytes": 527794176,
+        "chapters": [
+          {
+            "startSeconds": 0,
+            "durationSeconds": 61.895156
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 0
+          },
+          {
+            "startSeconds": 61.895156,
+            "durationSeconds": 61.895156
+          }
+        ],
+        "segments": [
+          {
+            "clip": "00028",
+            "startSeconds": 0,
+            "durationSeconds": 61.895156
+          },
+          {
+            "clip": "00029",
+            "startSeconds": 61.895156,
+            "durationSeconds": 61.895156
+          }
+        ],
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 6,
+            "rateCode": 1,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          },
+          {
+            "type": "audio",
+            "codec": "LPCM",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 128,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "LPCM",
+            "category": "audio",
+            "pid": 4353,
+            "codingTypeCode": 128,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "fra",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "LPCM",
+            "category": "audio",
+            "pid": 4354,
+            "codingTypeCode": 128,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "spa",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "LPCM",
+            "category": "audio",
+            "pid": 4355,
+            "codingTypeCode": 128,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4608,
+            "codingTypeCode": 144,
+            "language": "eng"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4609,
+            "codingTypeCode": 144,
+            "language": "eng"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4610,
+            "codingTypeCode": 144,
+            "language": "fra"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4611,
+            "codingTypeCode": 144,
+            "language": "spa"
+          },
+          {
+            "type": "menu",
+            "codec": "Interactive Graphics",
+            "category": "interactiveGraphics",
+            "pid": 5120,
+            "codingTypeCode": 145,
+            "language": "eng"
+          }
+        ]
+      },
+      {
+        "source": {
+          "path": "BDMV/STREAM/00000.m2ts"
+        },
+        "durationSeconds": 13.430067,
+        "sizeBytes": 37085184,
+        "segments": [
+          {
+            "clip": "00000",
+            "startSeconds": 0,
+            "durationSeconds": 13.430067
+          }
+        ],
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 6,
+            "rateCode": 1,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 6,
+            "rateCode": 1,
+            "language": "eng",
+            "sampleRate": 48000
+          }
+        ]
+      },
+      {
+        "source": {
+          "path": "BDMV/STREAM/00001.m2ts"
+        },
+        "durationSeconds": 80.497067,
+        "sizeBytes": 157519872,
+        "segments": [
+          {
+            "clip": "00001",
+            "startSeconds": 0,
+            "durationSeconds": 80.497067
+          }
+        ],
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 6,
+            "rateCode": 1,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 6,
+            "rateCode": 1,
+            "language": "eng",
+            "sampleRate": 48000
+          }
+        ]
+      },
+      {
+        "source": {
+          "path": "BDMV/STREAM/00019.m2ts"
+        },
+        "durationSeconds": 5.005,
+        "sizeBytes": 10364928,
+        "segments": [
+          {
+            "clip": "00019",
+            "startSeconds": 0,
+            "durationSeconds": 5.005
+          }
+        ],
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 4,
+            "rateCode": 4,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 29.97,
+            "isInterlaced": true
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          }
+        ]
+      },
+      {
+        "source": {
+          "path": "BDMV/STREAM/00020.m2ts"
+        },
+        "durationSeconds": 5.005,
+        "sizeBytes": 11341824,
+        "segments": [
+          {
+            "clip": "00020",
+            "startSeconds": 0,
+            "durationSeconds": 5.005
+          }
+        ],
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 4,
+            "rateCode": 4,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 29.97,
+            "isInterlaced": true
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          }
+        ]
+      },
+      {
+        "source": {
+          "path": "BDMV/STREAM/00021.m2ts"
+        },
+        "durationSeconds": 5.005,
+        "sizeBytes": 11163648,
+        "segments": [
+          {
+            "clip": "00021",
+            "startSeconds": 0,
+            "durationSeconds": 5.005
+          }
+        ],
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 4,
+            "rateCode": 4,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 29.97,
+            "isInterlaced": true
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          }
+        ]
+      },
+      {
+        "source": {
+          "path": "BDMV/STREAM/00022.m2ts"
+        },
+        "durationSeconds": 5.005,
+        "sizeBytes": 9916416,
+        "segments": [
+          {
+            "clip": "00022",
+            "startSeconds": 0,
+            "durationSeconds": 5.005
+          }
+        ],
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 4,
+            "rateCode": 4,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 29.97,
+            "isInterlaced": true
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          }
+        ]
+      },
+      {
+        "source": {
+          "path": "BDMV/STREAM/00023.m2ts"
+        },
+        "durationSeconds": 5.005,
+        "sizeBytes": 10242048,
+        "segments": [
+          {
+            "clip": "00023",
+            "startSeconds": 0,
+            "durationSeconds": 5.005
+          }
+        ],
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 4,
+            "rateCode": 4,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 29.97,
+            "isInterlaced": true
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          }
+        ]
+      },
+      {
+        "source": {
+          "path": "BDMV/STREAM/00024.m2ts"
+        },
+        "durationSeconds": 5.005,
+        "sizeBytes": 10383360,
+        "segments": [
+          {
+            "clip": "00024",
+            "startSeconds": 0,
+            "durationSeconds": 5.005
+          }
+        ],
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 4,
+            "rateCode": 4,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 29.97,
+            "isInterlaced": true
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          }
+        ]
+      },
+      {
+        "source": {
+          "path": "BDMV/STREAM/00025.m2ts"
+        },
+        "durationSeconds": 12.012,
+        "sizeBytes": 10248192,
+        "segments": [
+          {
+            "clip": "00025",
+            "startSeconds": 0,
+            "durationSeconds": 12.012
+          }
+        ],
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 6,
+            "rateCode": 1,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          }
+        ]
+      },
+      {
+        "source": {
+          "path": "BDMV/STREAM/00028.m2ts"
+        },
+        "durationSeconds": 61.895156,
+        "sizeBytes": 263104512,
+        "segments": [
+          {
+            "clip": "00028",
+            "startSeconds": 0,
+            "durationSeconds": 61.895156
+          }
+        ],
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 6,
+            "rateCode": 1,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          },
+          {
+            "type": "audio",
+            "codec": "LPCM",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 128,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "LPCM",
+            "category": "audio",
+            "pid": 4353,
+            "codingTypeCode": 128,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "fra",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "LPCM",
+            "category": "audio",
+            "pid": 4354,
+            "codingTypeCode": 128,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "spa",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "LPCM",
+            "category": "audio",
+            "pid": 4355,
+            "codingTypeCode": 128,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4608,
+            "codingTypeCode": 144,
+            "language": "eng"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4609,
+            "codingTypeCode": 144,
+            "language": "eng"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4610,
+            "codingTypeCode": 144,
+            "language": "fra"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4611,
+            "codingTypeCode": 144,
+            "language": "spa"
+          }
+        ]
+      },
+      {
+        "source": {
+          "path": "BDMV/STREAM/00029.m2ts"
+        },
+        "durationSeconds": 61.895156,
+        "sizeBytes": 264689664,
+        "segments": [
+          {
+            "clip": "00029",
+            "startSeconds": 0,
+            "durationSeconds": 61.895156
+          }
+        ],
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 6,
+            "rateCode": 1,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          },
+          {
+            "type": "audio",
+            "codec": "LPCM",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 128,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "LPCM",
+            "category": "audio",
+            "pid": 4353,
+            "codingTypeCode": 128,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "fra",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "LPCM",
+            "category": "audio",
+            "pid": 4354,
+            "codingTypeCode": 128,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "spa",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "LPCM",
+            "category": "audio",
+            "pid": 4355,
+            "codingTypeCode": 128,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4608,
+            "codingTypeCode": 144,
+            "language": "eng"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4609,
+            "codingTypeCode": 144,
+            "language": "eng"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4610,
+            "codingTypeCode": 144,
+            "language": "fra"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4611,
+            "codingTypeCode": 144,
+            "language": "spa"
+          }
+        ]
+      }
+    ],
+    "clips": [
+      {
+        "clipId": "00000",
+        "streamPath": "BDMV/STREAM/00000.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00000.clpi",
+        "durationSeconds": 13.430067,
+        "numberOfSourcePackets": 193152,
+        "transportStreamRecordingRate": 6000000,
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 6,
+            "rateCode": 1,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 6,
+            "rateCode": 1,
+            "language": "eng",
+            "sampleRate": 48000
+          }
+        ]
+      },
+      {
+        "clipId": "00001",
+        "streamPath": "BDMV/STREAM/00001.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00001.clpi",
+        "durationSeconds": 80.497067,
+        "numberOfSourcePackets": 820416,
+        "transportStreamRecordingRate": 6000000,
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 6,
+            "rateCode": 1,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 6,
+            "rateCode": 1,
+            "language": "eng",
+            "sampleRate": 48000
+          }
+        ]
+      },
+      {
+        "clipId": "00003",
+        "streamPath": "BDMV/STREAM/00003.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00003.clpi",
+        "durationSeconds": 7524.517,
+        "numberOfSourcePackets": 120588352,
+        "transportStreamRecordingRate": 6000000,
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 6,
+            "rateCode": 1,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 6,
+            "rateCode": 1,
+            "language": "eng",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4353,
+            "codingTypeCode": 129,
+            "formatCode": 6,
+            "rateCode": 1,
+            "language": "fra",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4354,
+            "codingTypeCode": 129,
+            "formatCode": 6,
+            "rateCode": 1,
+            "language": "spa",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4355,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4608,
+            "codingTypeCode": 144,
+            "language": "eng"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4609,
+            "codingTypeCode": 144,
+            "language": "eng"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4610,
+            "codingTypeCode": 144,
+            "language": "fra"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4611,
+            "codingTypeCode": 144,
+            "language": "spa"
+          }
+        ]
+      },
+      {
+        "clipId": "00019",
+        "streamPath": "BDMV/STREAM/00019.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00019.clpi",
+        "durationSeconds": 5.005,
+        "numberOfSourcePackets": 53984,
+        "transportStreamRecordingRate": 6000000,
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 4,
+            "rateCode": 4,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 29.97,
+            "isInterlaced": true
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          }
+        ]
+      },
+      {
+        "clipId": "00020",
+        "streamPath": "BDMV/STREAM/00020.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00020.clpi",
+        "durationSeconds": 5.005,
+        "numberOfSourcePackets": 59072,
+        "transportStreamRecordingRate": 6000000,
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 4,
+            "rateCode": 4,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 29.97,
+            "isInterlaced": true
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          }
+        ]
+      },
+      {
+        "clipId": "00021",
+        "streamPath": "BDMV/STREAM/00021.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00021.clpi",
+        "durationSeconds": 5.005,
+        "numberOfSourcePackets": 58144,
+        "transportStreamRecordingRate": 6000000,
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 4,
+            "rateCode": 4,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 29.97,
+            "isInterlaced": true
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          }
+        ]
+      },
+      {
+        "clipId": "00022",
+        "streamPath": "BDMV/STREAM/00022.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00022.clpi",
+        "durationSeconds": 5.005,
+        "numberOfSourcePackets": 51648,
+        "transportStreamRecordingRate": 6000000,
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 4,
+            "rateCode": 4,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 29.97,
+            "isInterlaced": true
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          }
+        ]
+      },
+      {
+        "clipId": "00023",
+        "streamPath": "BDMV/STREAM/00023.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00023.clpi",
+        "durationSeconds": 5.005,
+        "numberOfSourcePackets": 53344,
+        "transportStreamRecordingRate": 6000000,
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 4,
+            "rateCode": 4,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 29.97,
+            "isInterlaced": true
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          }
+        ]
+      },
+      {
+        "clipId": "00024",
+        "streamPath": "BDMV/STREAM/00024.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00024.clpi",
+        "durationSeconds": 5.005,
+        "numberOfSourcePackets": 54080,
+        "transportStreamRecordingRate": 6000000,
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 4,
+            "rateCode": 4,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 29.97,
+            "isInterlaced": true
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          }
+        ]
+      },
+      {
+        "clipId": "00025",
+        "streamPath": "BDMV/STREAM/00025.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00025.clpi",
+        "durationSeconds": 12.012,
+        "numberOfSourcePackets": 53376,
+        "transportStreamRecordingRate": 6000000,
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 6,
+            "rateCode": 1,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          },
+          {
+            "type": "audio",
+            "codec": "AC-3",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 129,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          }
+        ]
+      },
+      {
+        "clipId": "00027",
+        "streamPath": "BDMV/STREAM/00027.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00027.clpi",
+        "durationSeconds": 1.824533,
+        "numberOfSourcePackets": 27584,
+        "transportStreamRecordingRate": 6000000,
+        "streams": [
+          {
+            "type": "menu",
+            "codec": "Interactive Graphics",
+            "category": "interactiveGraphics",
+            "pid": 5120,
+            "codingTypeCode": 145,
+            "language": "eng"
+          }
+        ]
+      },
+      {
+        "clipId": "00028",
+        "streamPath": "BDMV/STREAM/00028.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00028.clpi",
+        "durationSeconds": 61.895156,
+        "numberOfSourcePackets": 1370336,
+        "transportStreamRecordingRate": 6000000,
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 6,
+            "rateCode": 1,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          },
+          {
+            "type": "audio",
+            "codec": "LPCM",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 128,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "LPCM",
+            "category": "audio",
+            "pid": 4353,
+            "codingTypeCode": 128,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "fra",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "LPCM",
+            "category": "audio",
+            "pid": 4354,
+            "codingTypeCode": 128,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "spa",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "LPCM",
+            "category": "audio",
+            "pid": 4355,
+            "codingTypeCode": 128,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4608,
+            "codingTypeCode": 144,
+            "language": "eng"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4609,
+            "codingTypeCode": 144,
+            "language": "eng"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4610,
+            "codingTypeCode": 144,
+            "language": "fra"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4611,
+            "codingTypeCode": 144,
+            "language": "spa"
+          }
+        ]
+      },
+      {
+        "clipId": "00029",
+        "streamPath": "BDMV/STREAM/00029.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00029.clpi",
+        "durationSeconds": 61.895156,
+        "numberOfSourcePackets": 1378592,
+        "transportStreamRecordingRate": 6000000,
+        "streams": [
+          {
+            "type": "video",
+            "codec": "MPEG-2 Video",
+            "category": "video",
+            "pid": 4113,
+            "codingTypeCode": 2,
+            "formatCode": 6,
+            "rateCode": 1,
+            "resolution": "1920x1080",
+            "aspectRatio": "16:9",
+            "frameRate": 23.976,
+            "isInterlaced": false
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4608,
+            "codingTypeCode": 144,
+            "language": "eng"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4609,
+            "codingTypeCode": 144,
+            "language": "eng"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4610,
+            "codingTypeCode": 144,
+            "language": "fra"
+          },
+          {
+            "type": "subtitle",
+            "codec": "Presentation Graphics",
+            "category": "presentationGraphics",
+            "pid": 4611,
+            "codingTypeCode": 144,
+            "language": "spa"
+          },
+          {
+            "type": "audio",
+            "codec": "LPCM",
+            "category": "audio",
+            "pid": 4352,
+            "codingTypeCode": 128,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "LPCM",
+            "category": "audio",
+            "pid": 4353,
+            "codingTypeCode": 128,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "fra",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "LPCM",
+            "category": "audio",
+            "pid": 4354,
+            "codingTypeCode": 128,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "spa",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          },
+          {
+            "type": "audio",
+            "codec": "LPCM",
+            "category": "audio",
+            "pid": 4355,
+            "codingTypeCode": 128,
+            "formatCode": 3,
+            "rateCode": 1,
+            "language": "eng",
+            "audioLayout": "stereo",
+            "sampleRate": 48000
+          }
+        ]
+      },
+      {
+        "clipId": "00030",
+        "streamPath": "BDMV/STREAM/00030.m2ts",
+        "clipInfoPath": "BDMV/CLIPINF/00030.clpi",
+        "durationSeconds": 1.837178,
+        "numberOfSourcePackets": 27712,
+        "transportStreamRecordingRate": 6000000,
+        "streams": [
+          {
+            "type": "menu",
+            "codec": "Interactive Graphics",
+            "category": "interactiveGraphics",
+            "pid": 5120,
+            "codingTypeCode": 145,
+            "language": "eng"
+          }
+        ]
+      }
+    ]
+  }
+}
